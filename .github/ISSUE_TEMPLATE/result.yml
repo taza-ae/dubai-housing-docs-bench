@@ -1,0 +1,33 @@
+name: Add a result
+description: You ran a model on the test split.
+title: "[result] "
+labels: ["result"]
+body:
+  - type: input
+    id: model
+    attributes:
+      label: Model or tool, with version and settings
+    validations:
+      required: true
+  - type: textarea
+    id: score
+    attributes:
+      label: Output of the scorer
+      description: What `python -m docbench.score predictions.jsonl --split test` prints.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: file
+    attributes:
+      label: Predictions
+      description: Attach the file (zip it first) or link to it, so that anyone can check the score.
+    validations:
+      required: true
+  - type: dropdown
+    id: training
+    attributes:
+      label: Was the model trained or tuned on this set?
+      options: ["No", "On the train split only", "Other, explained above"]
+    validations:
+      required: true

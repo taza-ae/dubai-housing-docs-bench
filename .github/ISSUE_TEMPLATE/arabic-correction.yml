@@ -1,0 +1,24 @@
+name: Arabic correction
+description: A label, a name or a sentence reads wrong in Arabic.
+title: "[arabic] "
+labels: ["arabic"]
+body:
+  - type: textarea
+    id: now
+    attributes:
+      label: What it says now
+      description: The text, and a document id such as tc-0008.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What it should say, and why
+    validations:
+      required: true
+  - type: checkboxes
+    id: native
+    attributes:
+      label: About you
+      options:
+        - label: Arabic is my first language

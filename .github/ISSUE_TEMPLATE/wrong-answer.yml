@@ -1,0 +1,18 @@
+name: Wrong answer in the ground truth
+description: The image says one thing and the metadata another, or the scorer refuses a right value.
+title: "[truth] "
+labels: ["ground truth"]
+body:
+  - type: input
+    id: doc
+    attributes:
+      label: Document id and field
+      placeholder: ub-0011, total_due
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What the image shows and what the metadata says
+    validations:
+      required: true
