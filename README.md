@@ -18,8 +18,9 @@ anybody's papers.
 
 ## Results
 
-A plain set of rules turns the text into fields. It was written against the train split, and the only thing that
-changes from row to row is who read the page.
+A plain set of rules turns the text into fields. It was tuned on the train and validation splits (one early
+mistake was found on test pages in layouts A to C, never D), and the only thing that changes from row to row is who
+read the page.
 
 <!--results-->
 | Who read the page | All fields | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C |

@@ -9,7 +9,8 @@ row of labels is matched with a row of values from left to right.
 
 It knows the label wordings of layouts A, B and C only, as a system built from the train split would. Layout D,
 which appears only in the test split, has other wordings and puts the value above its label. The rules were
-written against the train and validation splits; the test split was used for scoring only.
+tuned on the train and validation splits. An early version was also looked at on test pages in layouts A to C, with
+perfect text, which showed a mistake with labels in two languages; layout D was never used to tune them.
 
 It is a baseline: no model and no training.
 """
