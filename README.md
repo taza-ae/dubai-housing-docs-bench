@@ -151,7 +151,7 @@ papers are needed.
   author  = {{Taza}},
   title   = {dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models},
   url     = {https://github.com/taza-ae/dubai-housing-docs-bench},
-  version = {1.0.0},
+  version = {1.0.1},
   year    = {2026}
 }
 ```
