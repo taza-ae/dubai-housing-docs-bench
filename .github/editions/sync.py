@@ -622,8 +622,14 @@ def check(name, hf_user, kaggle_user):
         ok = False
     try:
         api = kaggle_api()
-        files = api.dataset_list_files(f"{kaggle_user}/{name}", page_size=200).files
-        names = sorted(f.name for f in files)
+        names, token = [], None
+        while True:  # 200 names a page at most
+            page = api.dataset_list_files(f"{kaggle_user}/{name}", page_token=token, page_size=200)
+            names += [f.name for f in page.files]
+            token = getattr(page, "next_page_token", None) or getattr(page, "nextPageToken", None)
+            if not token:
+                break
+        names.sort()
         want_k = sorted(kaggle_name(f) for f in os.listdir(os.path.join(BUILD, name, "kaggle")) if f != "dataset-metadata.json")
         missing = set(want_k) - set(names)
         log(f"kaggle: {len(names)} files" + (f", missing {sorted(missing)}" if missing else ""))
