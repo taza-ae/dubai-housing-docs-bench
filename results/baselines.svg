@@ -1,40 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 470" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="Field F1 of each baseline on layouts it has seen and on the layout it has not">
-<rect width="960" height="470" rx="14" fill="#ffffff"/>
-<text x="32" y="42" font-size="22" font-weight="700" fill="#0b334f">A layout the rules have not seen costs more than bad reading</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 544" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" aria-label="Field F1 of each baseline on layouts it has seen and on the layout it has not">
+<rect width="960" height="544" rx="14" fill="#ffffff"/>
+<text x="32" y="42" font-size="22" font-weight="700" fill="#0b334f">A new layout breaks the rules, not the model that sees the page</text>
 <circle cx="40" cy="70" r="7" fill="#1d7c8c"/><text x="54" y="75" font-size="15" fill="#0b334f">layouts A, B and C</text>
 <circle cx="206" cy="70" r="7" fill="#d9502a"/><text x="220" y="75" font-size="15" fill="#0b334f">layout D, only in the test split</text>
-<line x1="250" x2="250" y1="102" y2="422" stroke="#e3e6e4"/>
-<text x="250" y="442" font-size="13" text-anchor="middle" fill="#5b7280">0</text>
-<line x1="402" x2="402" y1="102" y2="422" stroke="#e3e6e4"/>
-<text x="402" y="442" font-size="13" text-anchor="middle" fill="#5b7280">0.25</text>
-<line x1="555" x2="555" y1="102" y2="422" stroke="#e3e6e4"/>
-<text x="555" y="442" font-size="13" text-anchor="middle" fill="#5b7280">0.5</text>
-<line x1="708" x2="708" y1="102" y2="422" stroke="#e3e6e4"/>
-<text x="708" y="442" font-size="13" text-anchor="middle" fill="#5b7280">0.75</text>
-<line x1="860" x2="860" y1="102" y2="422" stroke="#e3e6e4"/>
-<text x="860" y="442" font-size="13" text-anchor="middle" fill="#5b7280">1</text>
-<text x="32" y="140" font-size="16" font-weight="600" fill="#0b334f">Perfect text + rules</text>
-<line x1="354.2" x2="860.0" y1="134" y2="134" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="354.2" cy="134" r="10" fill="#d9502a"/>
-<circle cx="860.0" cy="134" r="10" fill="#1d7c8c"/>
-<text x="860.0" y="164" font-size="14" text-anchor="middle" fill="#0b334f">1.00</text>
-<text x="354.2" y="164" font-size="14" text-anchor="middle" fill="#0b334f">0.17</text>
-<text x="32" y="214" font-size="16" font-weight="600" fill="#0b334f">Tesseract + rules</text>
-<line x1="274.6" x2="627.8" y1="208" y2="208" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="274.6" cy="208" r="10" fill="#d9502a"/>
-<circle cx="627.8" cy="208" r="10" fill="#1d7c8c"/>
-<text x="627.8" y="238" font-size="14" text-anchor="middle" fill="#0b334f">0.62</text>
-<text x="274.6" y="238" font-size="14" text-anchor="middle" fill="#0b334f">0.04</text>
-<text x="32" y="288" font-size="16" font-weight="600" fill="#0b334f">EasyOCR + rules</text>
-<line x1="270.4" x2="579.2" y1="282" y2="282" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="270.4" cy="282" r="10" fill="#d9502a"/>
-<circle cx="579.2" cy="282" r="10" fill="#1d7c8c"/>
-<text x="579.2" y="312" font-size="14" text-anchor="middle" fill="#0b334f">0.54</text>
-<text x="270.4" y="312" font-size="14" text-anchor="middle" fill="#0b334f">0.03</text>
-<text x="32" y="362" font-size="16" font-weight="600" fill="#0b334f">RapidOCR + rules</text>
-<line x1="256.3" x2="505.8" y1="356" y2="356" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
-<circle cx="256.3" cy="356" r="10" fill="#d9502a"/>
-<circle cx="505.8" cy="356" r="10" fill="#1d7c8c"/>
-<text x="505.8" y="386" font-size="14" text-anchor="middle" fill="#0b334f">0.42</text>
-<text x="256.3" y="386" font-size="14" text-anchor="middle" fill="#0b334f">0.01</text>
+<line x1="250" x2="250" y1="102" y2="496" stroke="#e3e6e4"/>
+<text x="250" y="516" font-size="13" text-anchor="middle" fill="#5b7280">0</text>
+<line x1="402" x2="402" y1="102" y2="496" stroke="#e3e6e4"/>
+<text x="402" y="516" font-size="13" text-anchor="middle" fill="#5b7280">0.25</text>
+<line x1="555" x2="555" y1="102" y2="496" stroke="#e3e6e4"/>
+<text x="555" y="516" font-size="13" text-anchor="middle" fill="#5b7280">0.5</text>
+<line x1="708" x2="708" y1="102" y2="496" stroke="#e3e6e4"/>
+<text x="708" y="516" font-size="13" text-anchor="middle" fill="#5b7280">0.75</text>
+<line x1="860" x2="860" y1="102" y2="496" stroke="#e3e6e4"/>
+<text x="860" y="516" font-size="13" text-anchor="middle" fill="#5b7280">1</text>
+<text x="32" y="140" font-size="16" font-weight="600" fill="#0b334f">Qwen3-VL 8B, no rules</text>
+<line x1="762.6" x2="792.2" y1="134" y2="134" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="762.6" cy="134" r="10" fill="#d9502a"/>
+<circle cx="792.2" cy="134" r="10" fill="#1d7c8c"/>
+<text x="799.4" y="164" font-size="14" text-anchor="middle" fill="#0b334f">0.89</text>
+<text x="755.4" y="164" font-size="14" text-anchor="middle" fill="#0b334f">0.84</text>
+<text x="32" y="214" font-size="16" font-weight="600" fill="#0b334f">Perfect text + rules</text>
+<line x1="352.8" x2="860.0" y1="208" y2="208" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="352.8" cy="208" r="10" fill="#d9502a"/>
+<circle cx="860.0" cy="208" r="10" fill="#1d7c8c"/>
+<text x="860.0" y="238" font-size="14" text-anchor="middle" fill="#0b334f">1.00</text>
+<text x="352.8" y="238" font-size="14" text-anchor="middle" fill="#0b334f">0.17</text>
+<text x="32" y="288" font-size="16" font-weight="600" fill="#0b334f">Tesseract + rules</text>
+<line x1="275.1" x2="628.4" y1="282" y2="282" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="275.1" cy="282" r="10" fill="#d9502a"/>
+<circle cx="628.4" cy="282" r="10" fill="#1d7c8c"/>
+<text x="628.4" y="312" font-size="14" text-anchor="middle" fill="#0b334f">0.62</text>
+<text x="275.1" y="312" font-size="14" text-anchor="middle" fill="#0b334f">0.04</text>
+<text x="32" y="362" font-size="16" font-weight="600" fill="#0b334f">EasyOCR + rules</text>
+<line x1="270.9" x2="579.2" y1="356" y2="356" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="270.9" cy="356" r="10" fill="#d9502a"/>
+<circle cx="579.2" cy="356" r="10" fill="#1d7c8c"/>
+<text x="579.2" y="386" font-size="14" text-anchor="middle" fill="#0b334f">0.54</text>
+<text x="270.9" y="386" font-size="14" text-anchor="middle" fill="#0b334f">0.03</text>
+<text x="32" y="436" font-size="16" font-weight="600" fill="#0b334f">RapidOCR + rules</text>
+<line x1="256.3" x2="505.8" y1="430" y2="430" stroke="#e3e6e4" stroke-width="4" stroke-linecap="round"/>
+<circle cx="256.3" cy="430" r="10" fill="#d9502a"/>
+<circle cx="505.8" cy="430" r="10" fill="#1d7c8c"/>
+<text x="505.8" y="460" font-size="14" text-anchor="middle" fill="#0b334f">0.42</text>
+<text x="256.3" y="460" font-size="14" text-anchor="middle" fill="#0b334f">0.01</text>
 <text x="928" y="42" font-size="13" text-anchor="end" fill="#5b7280">Field F1, test split · taza.ae</text></svg>

@@ -72,8 +72,8 @@
    "english_f1": "F1 on English pages, layouts A to C",
    "bilingual_f1": "F1 on pages in both languages, layouts A to C",
    "arabic_f1": "F1 on Arabic pages, layouts A to C",
-   "latin_words_f1": "Reading: F1 over Latin words",
-   "arabic_words_f1": "Reading: F1 over Arabic words"
+   "latin_words_f1": "Reading: F1 over Latin words; empty for a model that gives fields without the page text",
+   "arabic_words_f1": "Reading: F1 over Arabic words; empty for a model that gives fields without the page text"
   }
  },
  "RESULTS.md": {

@@ -16,6 +16,8 @@ sys.path.insert(0, ROOT)
 from docbench import score  # noqa: E402
 
 SYSTEMS = [  # file, name, short note
+    ("qwen3-vl-8b", "Qwen3-VL 8B, no rules", "Qwen3-VL-8B-Instruct in 4 bits (mlx-community), mlx-vlm 0.8.6: an open vision model that is "
+     "given the picture and the names of the fields, and nothing else; prompt in `baselines/vision_model.py`"),
     ("oracle", "Perfect text + rules", "the page's own text instead of OCR: what the rules could reach"),
     ("tesseract", "Tesseract + rules", "tesseract.js 7.0.0, eng and ara models"),
     ("easyocr", "EasyOCR + rules", "easyocr 1.7.2, ar and en"),
@@ -47,7 +49,7 @@ def compute():
         rows.append([label, o["f1"], o["precision"], o["recall"], o["soft_f1"],
                      f1_of(truth, preds, lambda t: t["layout"] != "D"), by["layout"]["D"]["f1"],
                      *[f1_of(truth, preds, lambda t: t["layout"] != "D" and t[dim] == v) for dim, v in SEEN_ONLY],
-                     o["text_f1_latin"], o["text_f1_arabic"]])
+                     o.get("text_f1_latin"), o.get("text_f1_arabic")])
     return rows
 
 
@@ -56,19 +58,20 @@ def csv_text(rows):
     w = csv.writer(out, lineterminator="\n")
     w.writerow(COLUMNS)
     for r in rows:
-        w.writerow([r[0]] + ["%.3f" % x for x in r[1:]])
+        w.writerow([r[0]] + ["" if x is None else "%.3f" % x for x in r[1:]])
     return out.getvalue()
 
 
 def md_text(rows):
     lines = ["# Baseline results", "",
              "Test split, 240 documents. Written by `baselines/results.py` from the files in `baselines/predictions/`.", "",
-             "| System | Field F1 | Precision | Recall | Layouts A to C | Layout D (new) | Scans | Photos | English | Two languages | Arabic |",
+             "| System | Layouts A to C | Layout D (new) | Scans | Photos | English | Two languages | Arabic | All pages | Precision | Recall |",
              "|---|---|---|---|---|---|---|---|---|---|---|"]
     for r in rows:
-        lines.append("| %s | **%.3f** | %s |" % (r[0], r[1], " | ".join("%.3f" % x for x in (r[2], r[3]) + tuple(r[5:12]))))
-    lines += ["", "Scans, photos and the three language columns are measured on layouts A to C.", "", "Reading alone, as an F1 over the words of the page:", "", "| System | Latin words | Arabic words |", "|---|---|---|"]
-    lines += ["| %s | %.3f | %.3f |" % (r[0], r[12], r[13]) for r in rows]
+        lines.append("| %s | **%.3f** | **%.3f** | %s |" % (r[0], r[5], r[6], " | ".join("%.3f" % x for x in tuple(r[7:12]) + (r[1], r[2], r[3]))))
+    lines += ["", "Field F1. Scans, photos and the three language columns are measured on layouts A to C; all pages, precision and "
+              "recall on the 240 pages, of which 150 are layout D.", "", "Reading alone, as an F1 over the words of the page:", "", "| System | Latin words | Arabic words |", "|---|---|---|"]
+    lines += ["| %s | %.3f | %.3f |" % (r[0], r[12], r[13]) for r in rows if r[12] is not None]
     lines += ["", "What was run:", ""]
     lines += ["- **%s**: %s" % (label, note) for name, label, note in SYSTEMS if label in {r[0] for r in rows}]
     return "\n".join(lines) + "\n"
@@ -76,9 +79,9 @@ def md_text(rows):
 
 def readme_text(old, rows):
     """The results table and the numbers quoted in the README."""
-    table = ["| Who read the page | All fields | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C |", "|---|---|---|---|---|---|"]
-    table += ["| %s | **%.2f** | %.2f | %.2f | %.2f | %.2f |" % (r[0], r[1], r[5], r[6], r[7], r[8]) for r in rows]
-    table += ["", "Field F1 on the 240 test pages; 1 is every field right. More columns: `results/RESULTS.md`."]
+    table = ["| Who read the page | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C | All pages |", "|---|---|---|---|---|---|"]
+    table += ["| %s | **%.2f** | **%.2f** | %.2f | %.2f | %.2f |" % (r[0], r[5], r[6], r[7], r[8], r[1]) for r in rows]
+    table += ["", "Field F1 on the 240 test pages, 150 of them in layout D; 1 is every field right. More columns: `results/RESULTS.md`."]
     a, b = "<!--results-->", "<!--/results-->"
     return old[:old.index(a) + len(a)] + "\n" + "\n".join(table) + "\n" + old[old.index(b):]
 
@@ -92,7 +95,7 @@ def chart(rows, dark):
     o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 %d" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" role="img" '
          'aria-label="Field F1 of each baseline on layouts it has seen and on the layout it has not">' % height,
          '<rect width="960" height="%d" rx="14" fill="%s"/>' % (height, bg),
-         '<text x="32" y="42" font-size="22" font-weight="700" fill="%s">A layout the rules have not seen costs more than bad reading</text>' % ink,
+         '<text x="32" y="42" font-size="22" font-weight="700" fill="%s">A new layout breaks the rules, not the model that sees the page</text>' % ink,
          '<circle cx="40" cy="70" r="7" fill="%s"/><text x="54" y="75" font-size="15" fill="%s">layouts A, B and C</text>' % (seen, ink),
          '<circle cx="206" cy="70" r="7" fill="%s"/><text x="220" y="75" font-size="15" fill="%s">layout D, only in the test split</text>' % (new, ink)]
     for t in (0, .25, .5, .75, 1):
@@ -105,8 +108,9 @@ def chart(rows, dark):
         o.append('<line x1="%.1f" x2="%.1f" y1="%d" y2="%d" stroke="%s" stroke-width="4" stroke-linecap="round"/>' % (x(b), x(a), y, y, grid))
         for v, c in ((b, new), (a, seen)):
             o.append('<circle cx="%.1f" cy="%d" r="10" fill="%s"/>' % (x(v), y, c))
-        o.append('<text x="%.1f" y="%d" font-size="14" text-anchor="middle" fill="%s">%.2f</text>' % (x(a), y + 30, ink, a))
-        o.append('<text x="%.1f" y="%d" font-size="14" text-anchor="middle" fill="%s">%.2f</text>' % (x(b), y + 30, ink, b))
+        push = max(0, 44 - abs(x(a) - x(b))) / 2 * (1 if a >= b else -1)  # two close dots: keep their figures apart
+        o.append('<text x="%.1f" y="%d" font-size="14" text-anchor="middle" fill="%s">%.2f</text>' % (x(a) + push, y + 30, ink, a))
+        o.append('<text x="%.1f" y="%d" font-size="14" text-anchor="middle" fill="%s">%.2f</text>' % (x(b) - push, y + 30, ink, b))
     o.append('<text x="928" y="%d" font-size="13" text-anchor="end" fill="%s">Field F1, test split · taza.ae</text></svg>' % (42, soft))
     return "\n".join(o) + "\n"
 

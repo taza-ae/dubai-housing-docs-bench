@@ -10,7 +10,9 @@
 - Split: 300 train, 60 validation, 240 test. Layouts A, B, C are in every split; layout D (150 pages) only in the test.
 - 361 scans and 239 phone-style photos. 300 pages in two languages, 155 English, 145 Arabic.
 - Main metric: F1 over fields, compared by kind (dates, amounts, ids, names). Give layouts A to C and layout D apart.
-- Baseline scores: results/RESULTS.md. They describe default settings of the versions named in SOURCES.md.
+- Baseline scores: results/RESULTS.md. Qwen3-VL 8B (open vision model, 4-bit, no rules): field F1 0.89 on layouts A to C,
+  0.84 on layout D; 1.00 on English and two-language pages of A to C, 0.53 on Arabic-only ones. Tesseract with rules: 0.62
+  and 0.04. They describe default settings of the versions named in SOURCES.md, not the models in general.
 - The Arabic has not yet been read by a native speaker.
 
 ## Links

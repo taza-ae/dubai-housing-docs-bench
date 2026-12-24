@@ -18,19 +18,21 @@ anybody's papers.
 
 ## Results
 
-A plain set of rules turns the text into fields. It was tuned on the train and validation splits (one early
-mistake was found on test pages in layouts A to C, never D), and the only thing that changes from row to row is who
-read the page.
+Two ways to read a page. **An open vision model**, Qwen3-VL 8B, gets the picture and the names of the fields and
+answers by itself. **An OCR tool with rules**: the tool turns the picture into text and one plain set of rules turns
+the text into fields, the same for every tool. The rules were tuned on the train and validation splits (one early
+mistake was found on test pages in layouts A to C, never D).
 
 <!--results-->
-| Who read the page | All fields | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C |
+| Who read the page | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C | All pages |
 |---|---|---|---|---|---|
-| Perfect text + rules | **0.59** | 1.00 | 0.17 | 1.00 | 1.00 |
-| Tesseract + rules | **0.32** | 0.62 | 0.04 | 0.68 | 0.47 |
-| EasyOCR + rules | **0.27** | 0.54 | 0.03 | 0.63 | 0.32 |
-| RapidOCR + rules | **0.19** | 0.42 | 0.01 | 0.44 | 0.38 |
+| Qwen3-VL 8B, no rules | **0.89** | **0.84** | 0.93 | 0.81 | 0.86 |
+| Perfect text + rules | **1.00** | **0.17** | 1.00 | 1.00 | 0.59 |
+| Tesseract + rules | **0.62** | **0.04** | 0.68 | 0.48 | 0.32 |
+| EasyOCR + rules | **0.54** | **0.03** | 0.63 | 0.32 | 0.27 |
+| RapidOCR + rules | **0.42** | **0.01** | 0.44 | 0.38 | 0.19 |
 
-Field F1 on the 240 test pages; 1 is every field right. More columns: `results/RESULTS.md`.
+Field F1 on the 240 test pages, 150 of them in layout D; 1 is every field right. More columns: `results/RESULTS.md`.
 <!--/results-->
 
 <picture>
@@ -40,15 +42,21 @@ Field F1 on the 240 test pages; 1 is every field right. More columns: `results/R
 
 What this shows:
 
+- **The vision model reads English and two-language pages without a mistake on layouts A to C, and Arabic-only pages
+  half right (0.53).** It confuses digits and names, and takes most Arabic service-charge notices for rent receipts.
+  On a two-language page it may answer in English, so that score says nothing about its Arabic.
+- **A new layout costs the model little (0.89 to 0.84) and breaks the rules (1.00 to 0.17), even with perfect text.**
+  Layout D uses other words for the same fields and prints the value above its label.
 - **With perfect text, the rules get every field right on layouts A to C.** Whatever a tool loses there, it lost in reading.
-- **Arabic is where reading breaks.** On layouts A to C, Tesseract scores 0.87 on English pages and 0.28 on Arabic ones.
-- **A phone photo costs a lot too.** EasyOCR falls from 0.63 on scans to 0.32 on photos, Tesseract from 0.68 to 0.47.
-- **Layout D is new to the rules, and even perfect text gives 0.17.** It uses other words for the same fields and prints
-  the value above its label. A model that understands the page, not the template, should pass both.
+- **Arabic is where OCR breaks too.** On layouts A to C, Tesseract scores 0.87 on English pages and 0.28 on Arabic ones.
+- **A phone photo costs a lot too.** EasyOCR falls from 0.63 on scans to 0.32 on photos, Tesseract from 0.68 to 0.48, the model from
+  0.93 to 0.81.
 - **RapidOCR's default models have no Arabic**, so Arabic-only pages give it nothing to work with.
 
 D makes up 150 of the 240 test pages, so read the two columns apart, not only the total. These are the tools' default
-settings on uncropped pictures, one run each, with no straightening of the page first.
+settings on uncropped pictures, one run each, with no straightening of the page first. The model ran on an ordinary
+Mac with 4-bit weights and one prompt; two of its answers were broken JSON and count as empty. A larger model or a
+longer prompt may well do better: [try yours](#score-your-own-model).
 
 ## Quick start
 
@@ -151,7 +159,7 @@ papers are needed.
   author  = {{Taza}},
   title   = {dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models},
   url     = {https://github.com/taza-ae/dubai-housing-docs-bench},
-  version = {1.0.1},
+  version = {1.1.0},
   year    = {2026}
 }
 ```

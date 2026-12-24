@@ -3,6 +3,7 @@ import collections
 import datetime
 import json
 import os
+import re
 import sys
 import unittest
 
@@ -112,6 +113,28 @@ class Pages(unittest.TestCase):
             self.assertEqual(has_en_label, r["language"] in ("bi", "en"))
 
 
+class Labels(unittest.TestCase):
+    """Slips a reader of the pages found: a word from another paper, and an Arabic chart drawn from left to right."""
+
+    def test_a_cheque_has_no_service_account(self):
+        for r in RECORDS:
+            if r["doc_type"] == "cheque":
+                body = html.page(r, "fonts").split("</style>")[1]
+                self.assertNotIn("Service Account", body, r["id"])
+                self.assertNotIn("حساب الخدمة", body, r["id"])
+
+    def test_the_utility_bill_keeps_its_own_word(self):
+        self.assertEqual(schema.label("account_number", "D", "en", "utility_bill"), "Service Account")
+        self.assertEqual(schema.label("account_number", "D", "en", "cheque"), "Drawer's Account")
+
+    def test_months_run_right_to_left_on_arabic_pages(self):
+        with open(os.path.join(ROOT, "docbench", "layouts.css"), encoding="utf-8") as f:
+            css = f.read()
+        self.assertIn(".lang-ar .bars{direction:rtl}", css)
+        page = next(html.page(r, "fonts") for r in RECORDS if r["doc_type"] == "utility_bill" and r["language"] == "ar")
+        self.assertIn("lang-ar", page.split("</style>")[1])
+
+
 class Normalise(unittest.TestCase):
     def test_dates(self):
         for s in ("2026-03-05", "05/03/2026", "5 March 2026", "05-Mar-2026", "5 مارس 2026", "٠٥/٠٣/٢٠٢٦", "٥ مارس ٢٠٢٦"):
@@ -208,6 +231,47 @@ class Dataset(unittest.TestCase):
                     for b in boxes:
                         x0, y0, x1, y1 = b["box"]
                         self.assertTrue(-4 <= x0 < x1 <= row["width"] + 4 and -4 <= y0 < y1 <= row["height"] + 4, (row["id"], b))
+
+
+class Release(unittest.TestCase):
+    def test_one_version_everywhere(self):
+        """The starter notebook once read the files of an older release."""
+        def read(*path):
+            with open(os.path.join(ROOT, *path), encoding="utf-8") as f:
+                return f.read()
+        version = re.search(r'^version: "(.+)"', read("CITATION.cff"), re.M).group(1)
+        self.assertIn("version = {%s}" % version, read("README.md"))
+        self.assertIn("/v%s/" % version, read(".github", "editions", "dubai-housing-docs-bench", "notebook.py"))
+        self.assertEqual(re.search(r"^## (\S+)", read("CHANGELOG.md"), re.M).group(1), version)
+
+
+class Results(unittest.TestCase):
+    def test_no_page_text_of_an_old_drawing(self):
+        """The words in metadata.jsonl are what is printed: no cheque page may still carry the old label."""
+        with open(os.path.join(DATA, "test", "metadata.jsonl"), encoding="utf-8") as f:
+            for row in map(json.loads, f):
+                if row["doc_type"] == "cheque":
+                    self.assertNotIn("Service Account", row["text"], row["id"])
+                    self.assertNotIn("حساب الخدمة", row["text"], row["id"])
+
+    def test_every_system_read_every_page(self):
+        import results
+        ids = set(score.load_truth(DATA, "test"))
+        for name, label, _ in results.SYSTEMS:
+            preds = score.load_predictions(os.path.join(ROOT, "baselines", "predictions", name + ".jsonl"))
+            self.assertEqual(set(preds), ids, label)
+
+    def test_a_vision_model_is_in_the_table(self):
+        import results
+        self.assertTrue(any("vision model" in note for _, _, note in results.SYSTEMS))
+
+    def test_the_two_layout_scores_come_first(self):
+        """150 of the 240 pages are layout D, so the total alone misleads: it stands last."""
+        with open(os.path.join(ROOT, "README.md"), encoding="utf-8") as f:
+            head = next(l for l in f if l.startswith("| Who read the page"))
+        cols = [c.strip() for c in head.strip().strip("|").split("|")]
+        self.assertEqual(cols[1:3], ["Layouts A to C", "Layout D (new)"])
+        self.assertEqual(cols[-1], "All pages")
 
 
 if __name__ == "__main__":

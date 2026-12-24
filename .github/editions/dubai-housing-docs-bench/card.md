@@ -35,17 +35,20 @@ fails there. Give the score for A to C and for D apart.
 
 ## Baselines
 
-The same rules read the fields each time; what changes is who read the page. Field F1 on the test split.
+Qwen3-VL 8B, an open vision model, gets the picture and the names of the fields and answers by itself. In the other
+rows an OCR tool reads the page and the same set of rules finds the fields. The model has no mistakes on English and
+two-language pages of layouts A to C and is half right on Arabic-only ones (0.53).
 
 <!--results-->
-| Who read the page | All fields | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C |
+| Who read the page | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C | All pages |
 |---|---|---|---|---|---|
-| Perfect text + rules | **0.59** | 1.00 | 0.17 | 1.00 | 1.00 |
-| Tesseract + rules | **0.32** | 0.62 | 0.04 | 0.68 | 0.47 |
-| EasyOCR + rules | **0.27** | 0.54 | 0.03 | 0.63 | 0.32 |
-| RapidOCR + rules | **0.19** | 0.42 | 0.01 | 0.44 | 0.38 |
+| Qwen3-VL 8B, no rules | **0.89** | **0.84** | 0.93 | 0.81 | 0.86 |
+| Perfect text + rules | **1.00** | **0.17** | 1.00 | 1.00 | 0.59 |
+| Tesseract + rules | **0.62** | **0.04** | 0.68 | 0.48 | 0.32 |
+| EasyOCR + rules | **0.54** | **0.03** | 0.63 | 0.32 | 0.27 |
+| RapidOCR + rules | **0.42** | **0.01** | 0.44 | 0.38 | 0.19 |
 
-Field F1 on the 240 test pages; 1 is every field right. More columns: `results/RESULTS.md`.
+Field F1 on the 240 test pages, 150 of them in layout D; 1 is every field right. More columns: `results/RESULTS.md`.
 <!--/results-->
 
 ## Fields
