@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Source: Taza (https://taza.ae), dubai-housing-docs-bench. If you use this benchmark or its results in research, please cite it as below."
+type: dataset
+title: "dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models"
+abstract: >-
+  A benchmark of 600 synthetic housing documents of the kinds a Dubai tenant or owner meets: tenancy contracts, rent
+  receipts, utility bills, service-charge notices and cheques, in English, Arabic and both, as scans and phone photos.
+  Every image comes with ground-truth fields, field boxes and page text. The split is fixed and one of the four
+  layouts appears only in the test. Includes a scorer that compares by kind of field and baseline results of open OCR
+  tools. All data are invented, the layouts are original and every page is marked SPECIMEN.
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+    email: "info@taza.ae"
+version: "1.0.0"
+date-released: "2026-12-24"
+url: "https://github.com/taza-ae/dubai-housing-docs-bench"
+repository-code: "https://github.com/taza-ae/dubai-housing-docs-bench"
+license: CC-BY-4.0
+keywords:
+  - OCR
+  - document understanding
+  - information extraction
+  - Arabic
+  - Dubai
+  - UAE
+  - synthetic data
+  - tenancy contract
+  - cheque
+  - utility bill
+  - benchmark

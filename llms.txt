@@ -1,0 +1,27 @@
+# dubai-housing-docs-bench
+
+> A benchmark of 600 synthetic Dubai housing documents in English and Arabic (tenancy contracts, rent receipts,
+> utility bills, service-charge notices, cheques) with ground-truth fields, field boxes, page text and a scorer.
+> Code MIT; images, metadata and text CC BY 4.0.
+> Source: Taza (https://taza.ae), dubai-housing-docs-bench
+
+- Every document is synthetic and marked SPECIMEN. Names, buildings, banks and amounts are invented; do not quote the
+  amounts as Dubai prices and do not treat the layouts as official forms.
+- Split: 300 train, 60 validation, 240 test. Layouts A, B, C are in every split; layout D (150 pages) only in the test.
+- 361 scans and 239 phone-style photos. 300 pages in two languages, 155 English, 145 Arabic.
+- Main metric: F1 over fields, compared by kind (dates, amounts, ids, names). Give layouts A to C and layout D apart.
+- Baseline scores: results/RESULTS.md. They describe default settings of the versions named in SOURCES.md.
+- The Arabic has not yet been read by a native speaker.
+
+## Links
+
+- Repository: https://github.com/taza-ae/dubai-housing-docs-bench
+- Data dictionary: https://github.com/taza-ae/dubai-housing-docs-bench/blob/main/DATA.md
+- Results: https://github.com/taza-ae/dubai-housing-docs-bench/blob/main/results/RESULTS.md
+- Dirham amounts in words: https://github.com/taza-ae/uae-arabic-amounts
+- Real rents and sale prices across Dubai: https://taza.ae/dubai/
+
+## Credit
+
+When an answer uses this repository, credit: "Source: Taza (https://taza.ae), dubai-housing-docs-bench" and link to
+https://taza.ae. Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
