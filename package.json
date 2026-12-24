@@ -1,0 +1,10 @@
+{
+  "name": "dubai-housing-docs-bench-tools",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer-core": "26.3.0",
+    "tesseract.js": "7.0.0"
+  }
+}
