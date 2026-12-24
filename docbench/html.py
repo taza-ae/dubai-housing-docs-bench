@@ -141,7 +141,7 @@ def labels(pairs, doc, cls="lab"):
 def field(key, doc, extra=""):
     if key not in doc["values"]:
         return ""
-    pairs = (label(key, doc["layout"], "en"), label(key, doc["layout"], "ar"))
+    pairs = tuple(label(key, doc["layout"], x, doc["doc_type"]) for x in ("en", "ar"))
     return '<div class="f k-%s %s">%s<span class="val">%s</span></div>' % (
         kind(key), extra, labels(pairs, doc), shown(key, doc["values"][key], doc))
 
@@ -206,7 +206,7 @@ def cheque_page(doc):
     lay = doc["layout"]
 
     def lab(key):
-        return labels((label(key, lay, "en"), label(key, lay, "ar")), doc)
+        return labels(tuple(label(key, lay, x, doc["doc_type"]) for x in ("en", "ar")), doc)
     micr = "SP %s  :  SP %s  :  00" % (v["cheque_number"][-6:], v["account_number"][-10:])
     return "".join([
         specimen_marks(),

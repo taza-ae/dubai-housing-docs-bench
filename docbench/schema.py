@@ -166,8 +166,17 @@ def kind(key):
     return F[key][0]
 
 
-def label(key, layout, lang):
+# Where one word cannot serve two papers: a "service account" belongs on a utility bill, not on a cheque.
+OWN_LABEL = {
+    ("cheque", "account_number", "D"): ("Drawer's Account", "حساب الساحب"),
+}
+
+
+def label(key, layout, lang, doc_type=None):
     """The label of a field in one layout: lang is 'en' or 'ar'."""
+    own = OWN_LABEL.get((doc_type, key, layout))
+    if own:
+        return own[0 if lang == "en" else 1]
     i = LAYOUTS.index(layout)
     return F[key][1][i] if lang == "en" else F[key][2][i]
 

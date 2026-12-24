@@ -3,6 +3,8 @@
 
     python tools/assemble.py WORK_DIR [DATA_DIR]
 
+A WORK_DIR with only some of the documents (generate.py --only) replaces those and keeps the other rows.
+
 Reads WORK_DIR/records.jsonl, clean/<id>.png and dom/<id>.json; writes DATA_DIR/<split>/<id>.jpg and
 DATA_DIR/<split>/metadata.jsonl (one line per image, the layout Hugging Face reads as an image folder).
 
@@ -120,9 +122,13 @@ def main(argv):
             "text": text, "boxes": json.dumps(boxes, ensure_ascii=False),
         })
     for split, rows in meta.items():
+        path = os.path.join(data_dir, split, "metadata.jsonl")
+        if os.path.exists(path):
+            new = {r["id"] for r in rows}
+            rows += [r for r in map(json.loads, open(path, encoding="utf-8")) if r["id"] not in new]
         rows.sort(key=lambda r: r["id"])
         body = "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows).encode("utf-8")
-        write_if_changed(os.path.join(data_dir, split, "metadata.jsonl"), body)
+        write_if_changed(path, body)
         print(split, len(rows))
 
 
