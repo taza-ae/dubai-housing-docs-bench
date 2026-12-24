@@ -1,0 +1,82 @@
+{
+  "name": "dubai-housing-docs-bench",
+  "github": "taza-ae/dubai-housing-docs-bench",
+  "doi": "",
+  "title": "Dubai Housing Documents: OCR Benchmark",
+  "subtitle": "600 synthetic contracts, bills and cheques in English and Arabic with answers",
+  "pretty_name": "Dubai housing documents: synthetic English and Arabic pages for document reading",
+  "licence": {
+    "hf": {
+      "license": "cc-by-4.0"
+    },
+    "kaggle": "CC-BY-4.0",
+    "kaggle_fallback": "other"
+  },
+  "files": [
+    "data/train/*.jpg",
+    "data/train/metadata.jsonl",
+    "data/validation/*.jpg",
+    "data/validation/metadata.jsonl",
+    "data/test/*.jpg",
+    "data/test/metadata.jsonl",
+    "data/documents.csv",
+    "results/baselines.csv",
+    "results/RESULTS.md",
+    "DATA.md",
+    "SOURCES.md",
+    "LICENSE-DATA.md",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "llms.txt"
+  ],
+  "kaggle_exclude": [
+    "data/train/metadata.jsonl",
+    "data/validation/metadata.jsonl",
+    "data/test/metadata.jsonl"
+  ],
+  "hf_images": [
+    "results/baselines.svg",
+    "img/samples.webp"
+  ],
+  "cover": ".github/social-preview.png",
+  "hf_task_categories": [
+    "image-to-text",
+    "visual-question-answering"
+  ],
+  "hf_tags": [
+    "ocr",
+    "document-understanding",
+    "information-extraction",
+    "arabic",
+    "dubai",
+    "uae",
+    "synthetic",
+    "benchmark",
+    "invoice",
+    "contract"
+  ],
+  "hf_size": "n<1K",
+  "hf_configs": [
+    {
+      "config_name": "default",
+      "data_files": "[{split: train, path: [\"data/train/*.jpg\", \"data/train/metadata.jsonl\"]}, {split: validation, path: [\"data/validation/*.jpg\", \"data/validation/metadata.jsonl\"]}, {split: test, path: [\"data/test/*.jpg\", \"data/test/metadata.jsonl\"]}]",
+      "default": true
+    }
+  ],
+  "kaggle_keywords": [
+    "languages",
+    "arabic",
+    "computer vision",
+    "nlp",
+    "image"
+  ],
+  "notebook_title": "Dubai housing documents: first look",
+  "credit_line": "Source: Taza (https://taza.ae), dubai-housing-docs-bench",
+  "notebook_tags": [
+    "beginner",
+    "pandas",
+    "computer vision"
+  ],
+  "sources": "Synthetic: every name, number and amount is invented by our own generator and every layout is our own. Fonts: Amiri, IBM Plex Sans Arabic, Cairo and Noto Naskh Arabic, SIL Open Font License 1.1.",
+  "update_frequency": "never"
+}
