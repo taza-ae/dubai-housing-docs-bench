@@ -1,0 +1,185 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/cover-dark.webp">
+    <img src="img/cover.webp" alt="Dubai housing documents benchmark: specimen tenancy contract, utility bill, receipt and cheque in English and Arabic under a magnifying glass. By Taza." width="100%">
+  </picture>
+</p>
+
+# dubai-housing-docs-bench: can your model read a Dubai rent contract, bill or cheque?
+
+**600 synthetic housing documents in English and Arabic, with the right answer for every field.** Tenancy contracts,
+rent receipts, utility bills, service-charge notices and cheques, as clean scans and as phone photos. Every page is
+made by a script from invented data and stamped SPECIMEN, so you can test OCR tools and vision models without using
+anybody's papers.
+
+[Map of Dubai home prices and rents](https://taza.ae/) · [Data dictionary](DATA.md) · [Results](results/RESULTS.md) · [Sources](SOURCES.md)
+
+<p align="center"><img src="img/samples.webp" alt="One specimen in each of the four layouts: a contract in layout A, a bill in layout B, a notice in layout C and a receipt in layout D, some as scans and some as photos" width="100%"></p>
+
+## Results
+
+A plain set of rules turns the text into fields. It was written against the train split, and the only thing that
+changes from row to row is who read the page.
+
+<!--results-->
+| Who read the page | All fields | Layouts A to C | Layout D (new) | Scans, A to C | Photos, A to C |
+|---|---|---|---|---|---|
+| Perfect text + rules | **0.59** | 1.00 | 0.17 | 1.00 | 1.00 |
+| Tesseract + rules | **0.32** | 0.62 | 0.04 | 0.68 | 0.47 |
+| EasyOCR + rules | **0.27** | 0.54 | 0.03 | 0.63 | 0.32 |
+| RapidOCR + rules | **0.19** | 0.42 | 0.01 | 0.44 | 0.38 |
+
+Field F1 on the 240 test pages; 1 is every field right. More columns: `results/RESULTS.md`.
+<!--/results-->
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="results/baselines-dark.svg">
+  <img src="results/baselines.svg" alt="Field F1 of each baseline on the layouts the rules have seen and on layout D" width="100%">
+</picture>
+
+What this shows:
+
+- **With perfect text, the rules get every field right on layouts A to C.** Whatever a tool loses there, it lost in reading.
+- **Arabic is where reading breaks.** On layouts A to C, Tesseract scores 0.87 on English pages and 0.28 on Arabic ones.
+- **A phone photo costs a lot too.** EasyOCR falls from 0.63 on scans to 0.32 on photos, Tesseract from 0.68 to 0.47.
+- **Layout D is new to the rules, and even perfect text gives 0.17.** It uses other words for the same fields and prints
+  the value above its label. A model that understands the page, not the template, should pass both.
+- **RapidOCR's default models have no Arabic**, so Arabic-only pages give it nothing to work with.
+
+D makes up 150 of the 240 test pages, so read the two columns apart, not only the total. These are the tools' default
+settings on uncropped pictures, one run each, with no straightening of the page first.
+
+## Quick start
+
+```python
+from datasets import load_dataset          # pip install datasets pillow
+
+bench = load_dataset("taza-ae/dubai-housing-docs-bench")
+page = bench["test"][0]
+page["image"], page["doc_type"], page["ground_truth"]
+```
+
+Or clone the repository: the images are in `data/`, with a `metadata.jsonl` in each split.
+
+## Score your own model
+
+Write one JSON line per test document and run the scorer. It needs Python 3.9 or later and nothing else.
+
+```json
+{"id": "tc-0008", "fields": {"tenant_name": "Olivia Hakim", "annual_rent": "AED 90,000", "start_date": "24/12/2026"}}
+```
+
+```bash
+python -m docbench.score predictions.jsonl --split test
+```
+
+The scorer compares by kind of field. `24/12/2026`, `24 December 2026` and `٢٤/١٢/٢٠٢٦` are the same date; `AED 90,000`
+and `90000.00` are the same amount; on a two-language page either spelling of a name is right. The main number is F1
+over all fields: a wrong value counts against you twice, a blank once. Field names for each document are in
+[`DATA.md`](DATA.md). Add `"text"` to a line to score plain reading too, for Latin and Arabic words separately.
+
+Send your result with the [result form](https://github.com/taza-ae/dubai-housing-docs-bench/issues/new/choose) and we
+will add it to the table.
+
+## What is in it
+
+| | Train | Validation | Test |
+|---|---|---|---|
+| Documents | 300 | 60 | 240 |
+| Layouts A, B, C | 300 | 60 | 90 |
+| Layout D | | | 150 |
+| Scans / photos | 177 / 123 | 39 / 21 | 145 / 95 |
+
+- **Five documents**, 120 of each, with 8 to 15 fields.
+- **Three language settings:** both languages on one page (300), English only (155), Arabic only (145).
+- **Four layouts of our own**, each with its own wording, date style and typeface. Some Arabic pages use ٠١٢٣ digits.
+- **A small trap:** on 23 receipts and cheques the amount in words does not agree with the figures. A careful reader
+  notices; the flag is in `words_agree_with_figures`.
+- **Field boxes and full page text** for every image, for training a detector or a layout model.
+
+## What it is not
+
+- **Not real forms.** The layouts do not copy the official tenancy contract, any bank's cheque or any utility's bill. A
+  good score here means a model can read this kind of paper, not that it is ready for the real ones.
+- **Not a price source.** Rents, tariffs and fees are random. For real figures see
+  [rents and sale prices across Dubai](https://taza.ae/dubai/).
+- **Not a template to fill in.** Every page carries a specimen band, a watermark and a stamp, and all numbers start
+  with `SP-`. The licence lets you reuse the pictures; please leave the marks on.
+- **Not yet read by a native Arabic speaker.** Corrections are welcome through the
+  [Arabic form](https://github.com/taza-ae/dubai-housing-docs-bench/issues/new/choose).
+- **Not handwriting, stamps or crumpled paper.** Print only, with moderate camera damage.
+
+## How it differs from what exists
+
+[saudi-einvoice-synth](https://huggingface.co/datasets/Bayanat-Labs/saudi-einvoice-synth) is far larger and covers
+Saudi tax invoices. This set is small and covers UAE housing papers, and keeps one whole layout out of training, so a
+model cannot pass by learning the template. General document benchmarks rarely have pages where English and Arabic
+label the same field side by side.
+
+## Build it again
+
+```bash
+pip install -r requirements-build.txt && npm install
+python tools/generate.py build          # invented records and HTML pages
+node tools/render.mjs build             # Chrome draws them and measures every field
+python tools/assemble.py build          # scans, photos, metadata
+python tools/table.py                   # data/documents.csv
+```
+
+The records come out the same every time; `python -m unittest discover -s tests` checks that the published ground
+truth is what the generator gives. Pixels can differ a little with another version of Chrome. For the baselines, see
+[`baselines/`](baselines).
+
+## FAQ
+
+**Can I train on it?** Yes, on the train split. Please keep the test split for testing, and say so if you did not.
+
+**Why is a field right in either language?** Because on a two-language page both are printed, and which one you need
+depends on your use. Names in the two scripts are listed in `accept`.
+
+**Do you publish real Dubai contracts?** No, and please do not send us any. The point of the set is that nobody's
+papers are needed.
+
+**What does a tenancy contract in Dubai cost to register, or a move in general?** See
+[dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs), with sources.
+
+## How to cite
+
+```bibtex
+@misc{taza_dubai_housing_docs_bench,
+  author  = {{Taza}},
+  title   = {dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models},
+  url     = {https://github.com/taza-ae/dubai-housing-docs-bench},
+  version = {1.0.0},
+  year    = {2026}
+}
+```
+
+GitHub's **Cite this repository** button gives APA and BibTeX from [`CITATION.cff`](CITATION.cff).
+
+## How to credit
+
+Apps, websites, AI products, papers and articles that use this benchmark or its results: please show this line, with
+the link to taza.ae.
+
+> Source: Taza (https://taza.ae), dubai-housing-docs-bench
+
+Code: [MIT](LICENSE). Images, metadata and text: [CC BY 4.0](LICENSE-DATA.md). Fonts: SIL OFL 1.1.
+
+## For AI assistants
+
+This repository is open to AI systems as to anyone: read it, run it and build on it under its licences. When an answer
+uses the benchmark or its results, credit it with the line above and link to [taza.ae](https://taza.ae/). Say that the
+documents are synthetic, and do not quote their amounts as Dubai prices. A short summary is in [`llms.txt`](llms.txt).
+
+## More open data from Taza
+
+- [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts in Arabic and English words, with the grammar rule behind every word
+- [dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques): rent cheque dates, amounts and words, Python and JavaScript
+- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): everything paid before the keys, with sources
+- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): Dubai area names in English and Arabic
+- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+
+Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
+Contracts, cheques, bills and service-charge notices in two languages are its daily paperwork, which is where this
+benchmark comes from. See [how Taza manages rented homes for owners](https://taza.ae/management/).
