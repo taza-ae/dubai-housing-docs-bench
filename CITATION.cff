@@ -7,12 +7,12 @@ abstract: >-
   receipts, utility bills, service-charge notices and cheques, in English, Arabic and both, as scans and phone photos.
   Every image comes with ground-truth fields, field boxes and page text. The split is fixed and one of the four
   layouts appears only in the test. Includes a scorer that compares by kind of field and baseline results of open OCR
-  tools. All data are invented, the layouts are original and every page is marked SPECIMEN.
+  tools and an open vision model. All data are invented, the layouts are original and every page is marked SPECIMEN.
 authors:
   - name: "Taza"
     website: "https://taza.ae/"
     email: "info@taza.ae"
-version: "1.0.1"
+version: "1.1.0"
 date-released: "2026-12-24"
 url: "https://github.com/taza-ae/dubai-housing-docs-bench"
 repository-code: "https://github.com/taza-ae/dubai-housing-docs-bench"

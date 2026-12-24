@@ -111,7 +111,7 @@ def render(text, target, src, ctx, campaign=None):
         rows = read_csv(src, rel)
         out = ["| " + " | ".join(h for _, h in cols) + " |", "|" + "---|" * len(cols)]
         for r in rows:
-            out.append("| " + " | ".join(fmt(r.get(c, "")) for c, _ in cols) + " |")
+            out.append("| " + " | ".join(r.get(c, "") if is_year(c) else fmt(r.get(c, "")) for c, _ in cols) + " |")
         return "\n".join(out)
 
     text = re.sub(r"\{\{TABLE:([^:}]+):([^}]+)\}\}", table, text)
@@ -196,6 +196,11 @@ def link_urls(text):
         to = url + "/" if re.fullmatch(r"https?://[^/]+", url) else url
         return f"[{url}]({to})" + m.group("url")[len(url):]
     return SKIP_OR_URL.sub(one, text)
+
+
+def is_year(column):
+    """Years are printed as they are: 2017, not 2,017."""
+    return re.search(r"(^|_)years?(_|$)", column.lower()) is not None
 
 
 def fmt(v):

@@ -15,7 +15,7 @@ import os
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-housing-docs-bench/v1.0.0/"
+RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-housing-docs-bench/v1.1.0/"
 CREDIT = "Source: Taza (https://taza.ae), dubai-housing-docs-bench"
 
 
@@ -59,14 +59,14 @@ contract[contract != ""].to_frame("value")
 docs.loc[docs.words_agree_with_figures == "no", ["id", "split", "amount", "amount_in_words"]].head(8)
 
 # %% [markdown]
-# ## What open OCR tools reach
+# ## What an open vision model and OCR tools reach
 #
-# The same rules read the fields each time; what changes is who read the page.
+# The vision model answers from the picture. For the OCR tools one set of rules finds the fields, so what changes is who read the page.
 
 # %%
 base = pd.read_csv(path("baselines.csv", "results/")).set_index("system")
 ax = base[["seen_layouts_f1", "new_layout_f1"]].iloc[::-1].plot.barh(color=["#1d7c8c", "#d9502a"], figsize=(9, 4), xlim=(0, 1))
-ax.legend(["layouts A to C", "layout D, new to the rules"])
+ax.legend(["layouts A to C", "layout D, only in the test"])
 ax.set_xlabel("Field F1, test split")
 ax.set_ylabel("")
 plt.figtext(0.01, -0.03, CREDIT)
