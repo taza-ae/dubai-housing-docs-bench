@@ -1,5 +1,7 @@
 <!--hf-->
 <p align="center"><a href="https://github.com/taza-ae/dubai-housing-docs-bench"><img src="img/cover.png" alt="Dubai housing documents benchmark: specimen contract, bill, receipt and cheque in English and Arabic. By Taza." width="100%"></a></p>
+
+[![DOI](https://zenodo.org/badge/DOI/{{DOI}}.svg)](https://doi.org/{{DOI}})
 <!--/hf-->
 
 # Dubai housing documents: can your model read them?
@@ -9,6 +11,7 @@ rent receipts, utility bills, service-charge notices and cheques, as scans and a
 buildings and amounts are invented, the four layouts are our own, and every page is stamped SPECIMEN.
 
 **[Map of Dubai home prices and rents](https://taza.ae/)** · [GitHub]({{GITHUB_URL}}) (scorer, generator, baselines) ·
+[DOI {{DOI}}](https://doi.org/{{DOI}}) ·
 <!--hf-->[Kaggle edition](https://www.kaggle.com/datasets/{{KAGGLE_ID}}/dubai-housing-docs-bench)<!--/hf--><!--kaggle-->[Hugging Face edition](https://huggingface.co/datasets/{{HF_ID}}/dubai-housing-docs-bench)<!--/kaggle-->
 
 <!--hf-->
@@ -76,3 +79,17 @@ Images, metadata and text: CC BY 4.0. Code: MIT. Please show this line, with the
 Taza is a Dubai company that makes a [free map of Dubai homes](https://taza.ae/) and publishes open data and tools
 about the city. Related: [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts), dirham amounts in Arabic
 and English words with the grammar rule behind every word.
+
+To cite: Taza, "dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models",
+{{GITHUB_URL}}, doi:{{DOI}}.
+
+```bibtex
+@misc{taza_dubai_housing_docs_bench,
+  author       = {{Taza}},
+  title        = {dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models},
+  year         = {2026},
+  howpublished = {\url{https://github.com/taza-ae/dubai-housing-docs-bench}},
+  doi          = {{{DOI}}},
+  note         = {Source: Taza (https://taza.ae), dubai-housing-docs-bench}
+}
+```

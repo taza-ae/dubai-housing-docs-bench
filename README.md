@@ -7,6 +7,8 @@
 
 # dubai-housing-docs-bench: can your model read a Dubai rent contract, bill or cheque?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25604597.svg)](https://doi.org/10.5281/zenodo.25604597)
+
 **600 synthetic housing documents in English and Arabic, with the right answer for every field.** Tenancy contracts,
 rent receipts, utility bills, service-charge notices and cheques, as clean scans and as phone photos. Every page is
 made by a script from invented data and stamped SPECIMEN, so you can test OCR tools and vision models without using
@@ -15,6 +17,8 @@ anybody's papers.
 [Map of Dubai home prices and rents](https://taza.ae/) · [Data dictionary](DATA.md) · [Results](results/RESULTS.md) · [Sources](SOURCES.md)
 
 <p align="center"><img src="img/samples.webp" alt="One specimen in each of the four layouts: a contract in layout A, a bill in layout B, a notice in layout C and a receipt in layout D, some as scans and some as photos" width="100%"></p>
+
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604597)
 
 ## Results
 
@@ -159,6 +163,7 @@ papers are needed.
   author  = {{Taza}},
   title   = {dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models},
   url     = {https://github.com/taza-ae/dubai-housing-docs-bench},
+  doi     = {10.5281/zenodo.25604597},
   version = {1.1.1},
   year    = {2026}
 }

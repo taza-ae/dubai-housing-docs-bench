@@ -1,7 +1,7 @@
 {
   "name": "dubai-housing-docs-bench",
   "github": "taza-ae/dubai-housing-docs-bench",
-  "doi": "",
+  "doi": "10.5281/zenodo.25604597",
   "title": "Dubai Housing Documents: OCR Benchmark",
   "subtitle": "600 synthetic contracts, bills and cheques in English and Arabic with answers",
   "pretty_name": "Dubai housing documents, synthetic English and Arabic pages for document reading",
