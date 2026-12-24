@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1
+
+No change to the data, the tables or the code: the release that is archived on Zenodo, so that this work can be cited
+by DOI.
+
 ## 1.1.0
 
 - The table has a model that sees the page: Qwen3-VL 8B, run locally, with its script and its answers. 0.89 on layouts

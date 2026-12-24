@@ -15,7 +15,7 @@ import os
 import matplotlib.pyplot as plt
 import pandas as pd
 
-RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-housing-docs-bench/v1.1.0/"
+RELEASE = "https://raw.githubusercontent.com/taza-ae/dubai-housing-docs-bench/v1.1.1/"
 CREDIT = "Source: Taza (https://taza.ae), dubai-housing-docs-bench"
 
 
