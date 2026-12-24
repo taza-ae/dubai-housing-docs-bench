@@ -14,7 +14,7 @@ rent receipts, utility bills, service-charge notices and cheques, as clean scans
 made by a script from invented data and stamped SPECIMEN, so you can test OCR tools and vision models without using
 anybody's papers.
 
-[Map of Dubai home prices and rents](https://taza.ae/) · [Data dictionary](DATA.md) · [Results](results/RESULTS.md) · [Sources](SOURCES.md)
+[Map of Dubai home prices and rents](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme) · [Data dictionary](DATA.md) · [Results](results/RESULTS.md) · [Sources](SOURCES.md)
 
 <p align="center"><img src="img/samples.webp" alt="One specimen in each of the four layouts: a contract in layout A, a bill in layout B, a notice in layout C and a receipt in layout D, some as scans and some as photos" width="100%"></p>
 
@@ -115,7 +115,7 @@ will add it to the table.
 - **Not real forms.** The layouts do not copy the official tenancy contract, any bank's cheque or any utility's bill. A
   good score here means a model can read this kind of paper, not that it is ready for the real ones.
 - **Not a price source.** Rents, tariffs and fees are random. For real figures see
-  [rents and sale prices across Dubai](https://taza.ae/dubai/).
+  [rents and sale prices across Dubai](https://taza.ae/dubai/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme).
 - **Not a template to fill in.** Every page carries a specimen band, a watermark and a stamp, and all numbers start
   with `SP-`. The licence lets you reuse the pictures; please leave the marks on.
 - **Not yet read by a native Arabic speaker.** Corrections are welcome through the
@@ -196,8 +196,8 @@ documents are synthetic, and do not quote their amounts as Dubai prices. A short
   place names written in Arabic and in English
 - [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
   comes back and when, with a calculator
-- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
+- [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 Contracts, cheques, bills and service-charge notices in two languages are its daily paperwork, which is where this
-benchmark comes from. See [how Taza manages rented homes for owners](https://taza.ae/management/).
+benchmark comes from. See [how Taza manages rented homes for owners](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme).
