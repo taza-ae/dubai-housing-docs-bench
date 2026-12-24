@@ -27,7 +27,7 @@ data/
 | `condition` | `scan` (361): slight skew, noise. `photo` (239): on a desk, at an angle, uneven light, a little blur |
 | `width`, `height` | Pixels |
 | `ground_truth` | JSON: field → `{"kind", "value", "accept"}` |
-| `words_agree_with_figures` | For receipts and cheques: `false` where the amount in words was made to differ from the figures. Empty elsewhere |
+| `words_agree_with_figures` | For receipts and cheques: `false` (`no` in `documents.csv`) where the amount in words was made to differ from the figures. Empty elsewhere |
 | `text` | The text of the page in reading order, without the specimen marks |
 | `boxes` | JSON list of `{"field", "lang", "text", "box"}`; `box` is `[x0, y0, x1, y1]` in pixels of the image |
 
