@@ -175,11 +175,15 @@ documents are synthetic, and do not quote their amounts as Dubai prices. A short
 
 ## More open data from Taza
 
-- [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts in Arabic and English words, with the grammar rule behind every word
-- [dubai-rent-cheques](https://github.com/taza-ae/dubai-rent-cheques): rent cheque dates, amounts and words, Python and JavaScript
-- [dubai-move-in-costs](https://github.com/taza-ae/dubai-move-in-costs): everything paid before the keys, with sources
-- [dubai-area-names](https://github.com/taza-ae/dubai-area-names): Dubai area names in English and Arabic
-- The whole library: [github.com/taza-ae](https://github.com/taza-ae)
+- [UAE amounts in words](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts written out in Arabic and
+  English, with the grammar rule behind every word and a checker
+- [Dubai rent cheques](https://github.com/taza-ae/dubai-rent-cheques): payment dates and amounts, with each amount
+  in English and Arabic words, for Python and JavaScript
+- [UAE place names bench](https://github.com/taza-ae/uae-place-names-bench): a test of how well search models match
+  place names written in Arabic and in English
+- [Dubai move-in costs](https://github.com/taza-ae/dubai-move-in-costs): what a tenant pays before the keys, what
+  comes back and when, with a calculator
+- [All open data and tools from Taza](https://taza.ae/open-data/), also on [GitHub](https://github.com/taza-ae)
 
 Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
 Contracts, cheques, bills and service-charge notices in two languages are its daily paperwork, which is where this
