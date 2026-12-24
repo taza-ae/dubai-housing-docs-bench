@@ -34,7 +34,7 @@ docs.groupby(["split", "layout"]).size().unstack(fill_value=0)
 # Layout D is only in the test split. It has its own words for the fields and prints the value above the label.
 
 # %%
-fig, axes = plt.subplots(1, 4, figsize=(20, 8))
+fig, axes = plt.subplots(1, 4, figsize=(20, 6))
 for ax, layout in zip(axes, "ABCD"):
     row = docs[(docs.layout == layout) & (docs.split == "test") & (docs.doc_type == "utility_bill")].iloc[0]
     ax.imshow(plt.imread(path(row.file_name, "data/test/"), format="jpg"))

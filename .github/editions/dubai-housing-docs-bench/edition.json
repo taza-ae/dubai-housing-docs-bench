@@ -4,7 +4,7 @@
   "doi": "",
   "title": "Dubai Housing Documents: OCR Benchmark",
   "subtitle": "600 synthetic contracts, bills and cheques in English and Arabic with answers",
-  "pretty_name": "Dubai housing documents: synthetic English and Arabic pages for document reading",
+  "pretty_name": "Dubai housing documents, synthetic English and Arabic pages for document reading",
   "licence": {
     "hf": {
       "license": "cc-by-4.0"
