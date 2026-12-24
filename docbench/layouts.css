@@ -1,0 +1,141 @@
+/* Four layouts of our own design. A, B and C appear in every split; D only in the test split. */
+@font-face{font-family:"Amiri";src:url("FONTS/Amiri-Regular.ttf");font-weight:400}
+@font-face{font-family:"Amiri";src:url("FONTS/Amiri-Bold.ttf");font-weight:700}
+@font-face{font-family:"Plex";src:url("FONTS/IBMPlexSansArabic-Regular.ttf");font-weight:400}
+@font-face{font-family:"Plex";src:url("FONTS/IBMPlexSansArabic-SemiBold.ttf");font-weight:600 700}
+@font-face{font-family:"Cairo";src:url("FONTS/Cairo.ttf");font-weight:200 1000}
+@font-face{font-family:"Naskh";src:url("FONTS/NotoNaskhArabic.ttf");font-weight:400 700}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#fff}
+.page{position:relative;overflow:hidden;width:794px;background:#fff;color:#16202a;padding:58px 46px 40px}
+.p-a4{padding-bottom:46px}.p-a5{padding:50px 38px 30px}.p-slip{height:352px;padding:46px 30px 18px}
+.band{position:absolute;left:0;right:0;top:0;height:26px;line-height:26px;text-align:center;direction:ltr;
+  font:600 11px/26px "Plex",sans-serif;letter-spacing:.09em;color:#fff;background:#b4472a;white-space:nowrap}
+.wm{position:absolute;left:-25%;top:-10%;width:150%;height:130%;transform:rotate(-27deg);direction:ltr;
+  display:flex;flex-wrap:wrap;align-content:space-around;justify-content:space-around;pointer-events:none;z-index:3}
+.wm span{font:700 46px/1 "Plex",sans-serif;color:rgba(11,51,79,.075);white-space:nowrap;padding:34px 40px}
+.p-a5 .wm span,.p-slip .wm span{font-size:34px;padding:18px 28px}
+.stamp{display:inline-block;transform:rotate(-5deg);border:2px solid #b4472a;color:#b4472a;border-radius:4px;
+  font:700 12px/1 "Plex",sans-serif;letter-spacing:.14em;padding:5px 8px;direction:ltr;vertical-align:middle}
+header{position:relative;z-index:1}
+.titles{display:flex;align-items:center;gap:14px;justify-content:space-between}
+.title{font-weight:700;font-size:25px;line-height:1.25}
+.issuer{margin-top:4px;display:flex;justify-content:space-between;gap:12px;font-size:13px;opacity:.85}
+.meta{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+section{margin-top:16px;position:relative;z-index:1}
+h2{font-size:13px;font-weight:700;display:flex;justify-content:space-between;gap:10px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}
+.f{display:grid;align-items:baseline;gap:2px 10px;min-height:24px}
+.val{display:flex;flex-wrap:wrap;gap:2px 14px;justify-content:space-between;font-weight:600}
+.lang-ar .val,.lang-en .val{justify-content:flex-start}
+.v.ar,.lab.ar,.title.ar,.st.ar,.iss.ar,.cl.ar,.nt.ar,.sg.ar{direction:rtl;text-align:right}
+.lang-bi .lab.ar,.lang-bi .st.ar,.lang-bi .title.ar,.lang-bi .iss.ar,.lang-bi .sg.ar{text-align:right}
+.k-words{grid-column:1/-1}.k-name,.k-text{grid-column:1/-1}
+.t-utility_bill .k-name,.t-utility_bill .k-text,.t-service_charge_notice .k-text{grid-column:auto}
+.total{margin-top:14px;position:relative;z-index:1}
+.total .f{padding:10px 12px}.total .val{font-size:20px}
+.words{margin-top:12px;position:relative;z-index:1}
+.words .val{font-weight:400;flex-direction:column;gap:4px}
+.clauses{font-size:12.5px;line-height:1.5}
+.cl-row{display:grid;grid-template-columns:1fr 1fr;gap:4px 22px;margin-bottom:6px}
+.lang-en .cl-row,.lang-ar .cl-row{grid-template-columns:1fr}.cl{display:block}
+.note{margin-top:14px;font-size:11.5px;opacity:.8;position:relative;z-index:1}.nt{display:block}
+.signs{position:relative;margin-top:34px;display:flex;gap:40px;z-index:1}
+.sign{flex:1;font-size:11.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px}
+.sign i{flex:0 0 100%;height:34px;border-bottom:1px solid #556}
+.t-rent_receipt .sign{max-width:300px;margin-inline-start:auto}
+.hist{margin-top:18px;position:relative;z-index:1}.hh{font-size:12px;display:flex;justify-content:space-between;margin-bottom:6px}
+.bars{display:flex;gap:16px;align-items:flex-end;height:92px;direction:ltr}
+.bar{flex:1;display:flex;flex-direction:column-reverse;align-items:center;font-size:10.5px}
+.bar i{width:100%;background:#9db7c4;border-radius:2px 2px 0 0;order:1}.bar b{order:2;font-weight:600}.bar em{font-style:normal;opacity:.7}
+
+/* ---- A: ruled form, serif ---- */
+.L-A{font:14.5px/1.35 "Amiri",serif}
+.L-A header{border-bottom:3px double #16202a;padding-bottom:10px}
+.L-A .titles{justify-content:center;gap:18px}.L-A .title{font-size:27px}
+.L-A .grid,.L-A .meta{gap:0;grid-template-columns:1fr;border-top:1px solid #16202a}
+.L-A .meta{margin-top:12px}
+.L-A .f{grid-template-columns:27% 1fr 27%;border:1px solid #16202a;border-top:0;padding:4px 8px}
+.L-A.lang-bi .lab.en{grid-column:1;grid-row:1}.L-A.lang-bi .val{grid-column:2;grid-row:1}.L-A.lang-bi .lab.ar{grid-column:3;grid-row:1}
+.L-A.lang-en .f,.L-A.lang-ar .f{grid-template-columns:34% 1fr}
+.L-A h2{background:#e9e9e4;border:1px solid #16202a;border-bottom:0;margin:0;padding:3px 8px;font-size:14px}
+.L-A .lab{font-weight:400}.L-A .total .f{border-top:1px solid #16202a;border-width:2px}
+.L-A .words .f{border-top:1px solid #16202a}.L-A.lang-bi .words .f{grid-template-columns:20% 1fr 20%}
+
+/* ---- B: teal header, cards, sans ---- */
+.L-B{font:13px/1.4 "Plex",sans-serif;color:#0f2433}
+.L-B header{background:#0b334f;color:#fff;margin:-32px -46px 0;padding:22px 46px 16px}
+.L-B.p-a5 header{margin:-24px -38px 0;padding:16px 38px 12px}
+.L-B .stamp{border-color:#ffb49d;color:#ffb49d}
+.L-B .meta .lab{color:#a9c9d8}.L-B h2{color:#0b334f;text-transform:uppercase;letter-spacing:.06em;font-size:11.5px}
+.L-B .f{grid-template-columns:1fr 1fr;background:#f1f6f8;border-radius:6px;padding:7px 10px}
+.L-B .meta .f{background:rgba(255,255,255,.09)}
+.L-B .lab{font-size:10.5px;color:#4c6b7c;letter-spacing:.02em}
+.L-B .lab.en{grid-column:1}.L-B .lab.ar{grid-column:2}.L-B.lang-en .lab,.L-B.lang-ar .lab{grid-column:1/-1}
+.L-B .val{grid-column:1/-1;font-size:14px}
+.L-B .total .f{background:#0b334f;color:#fff}.L-B .total .lab{color:#a9c9d8}
+.L-B .bar i{background:#2f7f8f}
+.L-B .k-text,.L-C .k-text{grid-column:auto}
+
+/* ---- C: dense grid, shaded label cells ---- */
+.L-C{font:12.5px/1.35 "Cairo",sans-serif;color:#1e293b}
+.L-C header{border:1.5px solid #334155;padding:10px 12px;background:#f8fafc}
+.L-C .title{font-size:22px}
+.L-C .grid,.L-C .meta{gap:0;border-top:1px solid #64748b;border-inline-start:1px solid #64748b}
+.L-C .f{grid-template-columns:40% 1fr;gap:0;border-bottom:1px solid #64748b;border-inline-end:1px solid #64748b;align-items:stretch}
+.L-C .lab{grid-column:1;background:#e2e8f0;padding:2px 7px;font-size:11px;font-weight:600}
+.L-C .lab.en{grid-row:1}.L-C.lang-bi .lab.ar{grid-row:2;text-align:left;direction:rtl}
+.L-C .val{grid-column:2;grid-row:1/span 2;padding:3px 8px;align-items:center}
+.L-C h2{background:#334155;color:#fff;padding:3px 8px;margin:0;font-size:12px}
+.L-C .total .f{border:1.5px solid #334155}.L-C .words .f{border:1px solid #64748b}
+.L-C .k-name .lab,.L-C .k-text .lab,.L-C .k-words .lab{}
+.L-C .bar i{background:#64748b}
+
+/* ---- D: held-out layout. Value above a dotted rule, label beneath; warm paper ---- */
+.L-D{font:13px/1.4 "Naskh","Plex",serif;background:#fbf8f3;color:#2a2019}
+.L-D header{display:grid;grid-template-columns:1fr 230px;gap:6px 22px;align-items:start;border-inline-start:6px solid #b4472a;padding-inline-start:14px}
+.L-D .titles{flex-direction:column;align-items:flex-start;gap:6px}.L-D .title{font-size:24px;display:block}
+.L-D .issuer{grid-column:1;flex-direction:column;gap:0}
+.L-D .meta{grid-column:2;grid-row:1/span 2;margin:0;grid-template-columns:1fr;background:#f1e9dc;padding:10px 12px;border-radius:3px}
+.L-D .grid{grid-template-columns:1fr 1fr 1fr;gap:12px 20px}
+.L-D .f{grid-template-columns:1fr 1fr;gap:1px 8px}
+.L-D .val{grid-column:1/-1;grid-row:1;border-bottom:1.5px dotted #8a7460;padding-bottom:2px;font-size:14.5px;font-family:"Plex","Naskh",sans-serif}
+.L-D .lab{grid-row:2;font-size:10.5px;color:#7a5d49}
+.L-D .lab.en{grid-column:1}.L-D .lab.ar{grid-column:2}.L-D.lang-en .lab,.L-D.lang-ar .lab{grid-column:1/-1}
+.L-D h2{color:#b4472a;font-size:12.5px;border-bottom:1px solid #d9c7b2;padding-bottom:3px;margin-bottom:9px}
+.L-D .k-name,.L-D .k-text,.L-D .k-words{grid-column:1/-1}
+.L-D.t-utility_bill .k-text,.L-D.t-service_charge_notice .k-text,.L-D .k-text.short{grid-column:auto}
+.L-D .total .f{background:#f1e9dc;border-radius:3px}.L-D .total .val{border:0}
+.L-D .bar i{background:#c98a6b}
+.L-D.p-a5 header{grid-template-columns:1fr 210px}
+
+/* ---- cheque ---- */
+.t-cheque{font-size:12.5px}
+.t-cheque .lab{font-size:10px;opacity:.75;font-weight:400}
+.t-cheque .val{display:inline-flex;font-weight:600}
+.cq-top{display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:1}
+.bank{font-size:17px;font-weight:700;display:flex;flex-direction:column;line-height:1.25}
+.cq-no{display:flex;flex-direction:column;align-items:flex-end;gap:1px}.cq-no .val{font-size:14px;letter-spacing:.04em;direction:ltr}
+.cq-no .lab{display:inline}.cq-no .lab.ar{margin-inline-start:8px}
+.cq-date{display:flex;justify-content:flex-end;align-items:baseline;gap:8px;margin-top:6px;position:relative;z-index:1}
+.cq-date .val{border-bottom:1px solid #445;min-width:130px;justify-content:center;padding:0 6px}
+.cq-pay{display:flex;align-items:baseline;gap:8px;margin-top:10px;position:relative;z-index:1}
+.line{flex:1;border-bottom:1px solid #445;padding:0 6px 1px;gap:4px 18px;flex-wrap:wrap;justify-content:space-between}
+.cq-mid{display:flex;gap:16px;align-items:flex-end;margin-top:10px;position:relative;z-index:1}
+.cq-words{flex:1;display:flex;align-items:baseline;gap:8px}.cq-words .val{font-weight:400;font-size:12px;flex-direction:column}
+.cq-amt{display:flex;flex-direction:column;align-items:flex-end;gap:2px}
+.box{border:1.5px solid #223;padding:5px 12px;font-size:16px;background:rgba(255,255,255,.6);white-space:nowrap}
+.cq-bot{position:absolute;left:30px;right:30px;bottom:38px;display:flex;justify-content:space-between;align-items:flex-end;z-index:1}
+.cq-acct{display:flex;flex-direction:column;gap:2px}.cq-acct>div{display:flex;gap:8px;align-items:baseline}
+.cq-bot .sign{flex:0 0 200px}
+.micr{position:absolute;left:30px;bottom:12px;font:13px/1 "Courier New",monospace;letter-spacing:.16em;direction:ltr;opacity:.8;z-index:1}
+.t-cheque.L-A{font-family:"Amiri",serif;font-size:13.5px;border:1.5px solid #16202a;background:#f4f7f2}
+.t-cheque.L-B{font-family:"Plex",sans-serif;background:linear-gradient(180deg,#e8f1f4,#f7fafb)}
+.t-cheque.L-B .cq-top{flex-direction:row-reverse}.t-cheque.L-B .cq-no{align-items:flex-start}
+.t-cheque.L-B .bank{color:#0b334f}
+.t-cheque.L-C{font-family:"Cairo",sans-serif;background:#f6f4ee;border-top:8px solid #334155}
+.t-cheque.L-C .cq-mid{flex-direction:row-reverse}.t-cheque.L-C .cq-amt{align-items:flex-start}
+.t-cheque.L-D{font-family:"Plex","Naskh",sans-serif;background:#fbf3ea;border-inline-start:10px solid #b4472a}
+.t-cheque.L-D .cq-date{justify-content:flex-start}.t-cheque.L-D .cq-mid{flex-direction:column;align-items:stretch;gap:6px}
+.t-cheque.L-D .cq-amt{flex-direction:row;align-items:center;gap:10px}
+.t-cheque.L-D .box{border-radius:14px;border-style:dashed}
