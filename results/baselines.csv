@@ -1,0 +1,5 @@
+system,f1,precision,recall,soft_f1,seen_layouts_f1,new_layout_f1,scan_f1,photo_f1,english_f1,bilingual_f1,arabic_f1,latin_words_f1,arabic_words_f1
+Perfect text + rules,0.593,0.924,0.436,0.593,1.000,0.171,1.000,1.000,1.000,1.000,1.000,1.000,1.000
+Tesseract + rules,0.319,0.701,0.206,0.338,0.619,0.040,0.683,0.472,0.866,0.615,0.278,0.672,0.677
+EasyOCR + rules,0.267,0.609,0.171,0.292,0.540,0.034,0.629,0.318,0.616,0.621,0.208,0.634,0.642
+RapidOCR + rules,0.192,0.661,0.112,0.221,0.419,0.010,0.439,0.380,0.565,0.481,0.000,0.550,0.000

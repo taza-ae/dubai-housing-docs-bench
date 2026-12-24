@@ -1,0 +1,2 @@
+easyocr==1.7.2
+rapidocr-onnxruntime==1.4.4
