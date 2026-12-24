@@ -75,5 +75,1829 @@
    "latin_words_f1": "Reading: F1 over Latin words",
    "arabic_words_f1": "Reading: F1 over Arabic words"
   }
+ },
+ "RESULTS.md": {
+  "description": "Baseline results on the test split, as tables."
+ },
+ "DATA.md": {
+  "description": "Data dictionary: folders, columns, fields of every document, what is hard about the set."
+ },
+ "SOURCES.md": {
+  "description": "Where everything comes from: invented data, fonts, tools and their licences."
+ },
+ "LICENSE-DATA.md": {
+  "description": "Licence of the data: CC BY 4.0."
+ },
+ "CHANGELOG.md": {
+  "description": "Changes by version."
+ },
+ "CITATION.cff": {
+  "description": "Citation metadata."
+ },
+ "llms.txt": {
+  "description": "Short summary for AI assistants."
+ },
+ "NOTICE": {
+  "description": "Credit line and what the specimen marks are for."
+ },
+ "ch-0002.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, photo; train split."
+ },
+ "ch-0004.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0006.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; train split."
+ },
+ "ch-0009.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0012.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, scan; train split."
+ },
+ "ch-0013.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0014.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0015.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0016.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0017.jpg": {
+  "description": "Synthetic cheque, English, layout B, photo; train split."
+ },
+ "ch-0018.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; train split."
+ },
+ "ch-0019.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0022.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, scan; train split."
+ },
+ "ch-0023.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, scan; train split."
+ },
+ "ch-0026.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0027.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0029.jpg": {
+  "description": "Synthetic cheque, English, layout B, photo; train split."
+ },
+ "ch-0031.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0032.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0035.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, scan; train split."
+ },
+ "ch-0037.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, photo; train split."
+ },
+ "ch-0039.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0040.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0041.jpg": {
+  "description": "Synthetic cheque, English, layout B, scan; train split."
+ },
+ "ch-0042.jpg": {
+  "description": "Synthetic cheque, English, layout C, photo; train split."
+ },
+ "ch-0043.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, photo; train split."
+ },
+ "ch-0044.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0045.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, photo; train split."
+ },
+ "ch-0047.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, photo; train split."
+ },
+ "ch-0048.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, scan; train split."
+ },
+ "ch-0050.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, photo; train split."
+ },
+ "ch-0051.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, photo; train split."
+ },
+ "ch-0052.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0053.jpg": {
+  "description": "Synthetic cheque, English, layout B, scan; train split."
+ },
+ "ch-0056.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, photo; train split."
+ },
+ "ch-0058.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, scan; train split."
+ },
+ "ch-0060.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, scan; train split."
+ },
+ "ch-0061.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0062.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0063.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0065.jpg": {
+  "description": "Synthetic cheque, English, layout B, photo; train split."
+ },
+ "ch-0066.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; train split."
+ },
+ "ch-0067.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0070.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, photo; train split."
+ },
+ "ch-0072.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, photo; train split."
+ },
+ "ch-0073.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0074.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0075.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0076.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0077.jpg": {
+  "description": "Synthetic cheque, English, layout B, scan; train split."
+ },
+ "ch-0081.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; train split."
+ },
+ "ch-0082.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, scan; train split."
+ },
+ "ch-0083.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, photo; train split."
+ },
+ "ch-0084.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, photo; train split."
+ },
+ "ch-0085.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; train split."
+ },
+ "ch-0086.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; train split."
+ },
+ "ch-0087.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, photo; train split."
+ },
+ "ch-0088.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; train split."
+ },
+ "ch-0089.jpg": {
+  "description": "Synthetic cheque, English, layout B, photo; train split."
+ },
+ "ch-0090.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; train split."
+ },
+ "rr-0001.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0002.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; train split."
+ },
+ "rr-0003.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; train split."
+ },
+ "rr-0004.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, scan; train split."
+ },
+ "rr-0005.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; train split."
+ },
+ "rr-0006.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, scan; train split."
+ },
+ "rr-0007.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0008.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, photo; train split."
+ },
+ "rr-0009.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; train split."
+ },
+ "rr-0010.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; train split."
+ },
+ "rr-0011.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, scan; train split."
+ },
+ "rr-0012.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, photo; train split."
+ },
+ "rr-0013.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0014.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; train split."
+ },
+ "rr-0016.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, scan; train split."
+ },
+ "rr-0017.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; train split."
+ },
+ "rr-0018.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, photo; train split."
+ },
+ "rr-0019.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0021.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; train split."
+ },
+ "rr-0024.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, scan; train split."
+ },
+ "rr-0029.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, photo; train split."
+ },
+ "rr-0030.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, photo; train split."
+ },
+ "rr-0031.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0033.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, photo; train split."
+ },
+ "rr-0035.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, photo; train split."
+ },
+ "rr-0036.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, scan; train split."
+ },
+ "rr-0039.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; train split."
+ },
+ "rr-0041.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; train split."
+ },
+ "rr-0042.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, scan; train split."
+ },
+ "rr-0044.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, photo; train split."
+ },
+ "rr-0045.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; train split."
+ },
+ "rr-0046.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; train split."
+ },
+ "rr-0047.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, scan; train split."
+ },
+ "rr-0049.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0052.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, photo; train split."
+ },
+ "rr-0054.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, photo; train split."
+ },
+ "rr-0055.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0056.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; train split."
+ },
+ "rr-0058.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; train split."
+ },
+ "rr-0059.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, scan; train split."
+ },
+ "rr-0060.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, scan; train split."
+ },
+ "rr-0061.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0062.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; train split."
+ },
+ "rr-0065.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; train split."
+ },
+ "rr-0067.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0069.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, photo; train split."
+ },
+ "rr-0070.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; train split."
+ },
+ "rr-0072.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, photo; train split."
+ },
+ "rr-0073.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; train split."
+ },
+ "rr-0074.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, photo; train split."
+ },
+ "rr-0076.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, photo; train split."
+ },
+ "rr-0077.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, photo; train split."
+ },
+ "rr-0078.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, scan; train split."
+ },
+ "rr-0079.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0080.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, photo; train split."
+ },
+ "rr-0081.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, photo; train split."
+ },
+ "rr-0082.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; train split."
+ },
+ "rr-0085.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, photo; train split."
+ },
+ "rr-0088.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, scan; train split."
+ },
+ "rr-0089.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; train split."
+ },
+ "sc-0001.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0002.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, photo; train split."
+ },
+ "sc-0003.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; train split."
+ },
+ "sc-0005.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0006.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, photo; train split."
+ },
+ "sc-0007.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; train split."
+ },
+ "sc-0008.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, photo; train split."
+ },
+ "sc-0011.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0012.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, scan; train split."
+ },
+ "sc-0017.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0019.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; train split."
+ },
+ "sc-0021.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0022.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, photo; train split."
+ },
+ "sc-0023.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0024.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, scan; train split."
+ },
+ "sc-0031.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0032.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, photo; train split."
+ },
+ "sc-0033.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0034.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, scan; train split."
+ },
+ "sc-0035.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0038.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0040.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, photo; train split."
+ },
+ "sc-0041.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0042.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, scan; train split."
+ },
+ "sc-0044.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0046.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, scan; train split."
+ },
+ "sc-0047.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0048.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, scan; train split."
+ },
+ "sc-0049.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; train split."
+ },
+ "sc-0050.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0051.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0052.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; train split."
+ },
+ "sc-0053.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0054.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, scan; train split."
+ },
+ "sc-0055.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0056.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0057.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0059.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0060.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, photo; train split."
+ },
+ "sc-0064.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, photo; train split."
+ },
+ "sc-0065.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, photo; train split."
+ },
+ "sc-0066.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, photo; train split."
+ },
+ "sc-0067.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0068.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0070.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, photo; train split."
+ },
+ "sc-0071.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; train split."
+ },
+ "sc-0074.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0075.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0076.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; train split."
+ },
+ "sc-0077.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0078.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, scan; train split."
+ },
+ "sc-0079.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0080.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0081.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; train split."
+ },
+ "sc-0085.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; train split."
+ },
+ "sc-0086.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; train split."
+ },
+ "sc-0087.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; train split."
+ },
+ "sc-0088.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; train split."
+ },
+ "sc-0089.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, scan; train split."
+ },
+ "sc-0090.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, photo; train split."
+ },
+ "tc-0001.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, photo; train split."
+ },
+ "tc-0003.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0004.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, scan; train split."
+ },
+ "tc-0005.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, photo; train split."
+ },
+ "tc-0007.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0009.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0011.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, scan; train split."
+ },
+ "tc-0013.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, photo; train split."
+ },
+ "tc-0014.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; train split."
+ },
+ "tc-0015.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0017.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, photo; train split."
+ },
+ "tc-0018.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, scan; train split."
+ },
+ "tc-0019.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0021.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0022.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, scan; train split."
+ },
+ "tc-0024.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, photo; train split."
+ },
+ "tc-0025.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0027.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0029.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, photo; train split."
+ },
+ "tc-0031.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0034.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, photo; train split."
+ },
+ "tc-0036.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, scan; train split."
+ },
+ "tc-0038.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; train split."
+ },
+ "tc-0040.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, scan; train split."
+ },
+ "tc-0041.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, scan; train split."
+ },
+ "tc-0042.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, scan; train split."
+ },
+ "tc-0043.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, photo; train split."
+ },
+ "tc-0045.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0046.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, photo; train split."
+ },
+ "tc-0047.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, scan; train split."
+ },
+ "tc-0048.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, photo; train split."
+ },
+ "tc-0051.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0052.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, photo; train split."
+ },
+ "tc-0053.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, photo; train split."
+ },
+ "tc-0054.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, photo; train split."
+ },
+ "tc-0055.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0057.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; train split."
+ },
+ "tc-0058.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, photo; train split."
+ },
+ "tc-0061.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, photo; train split."
+ },
+ "tc-0062.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; train split."
+ },
+ "tc-0063.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0064.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, scan; train split."
+ },
+ "tc-0067.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, photo; train split."
+ },
+ "tc-0068.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; train split."
+ },
+ "tc-0069.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0071.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, photo; train split."
+ },
+ "tc-0072.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, photo; train split."
+ },
+ "tc-0073.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0074.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; train split."
+ },
+ "tc-0075.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0076.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, photo; train split."
+ },
+ "tc-0077.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, photo; train split."
+ },
+ "tc-0079.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0081.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; train split."
+ },
+ "tc-0082.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, scan; train split."
+ },
+ "tc-0083.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, photo; train split."
+ },
+ "tc-0084.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, photo; train split."
+ },
+ "tc-0085.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; train split."
+ },
+ "tc-0086.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; train split."
+ },
+ "tc-0090.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, photo; train split."
+ },
+ "ub-0001.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, photo; train split."
+ },
+ "ub-0005.jpg": {
+  "description": "Synthetic utility bill, English, layout B, photo; train split."
+ },
+ "ub-0007.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0008.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0012.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, scan; train split."
+ },
+ "ub-0013.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, photo; train split."
+ },
+ "ub-0014.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0015.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0017.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; train split."
+ },
+ "ub-0018.jpg": {
+  "description": "Synthetic utility bill, English, layout C, scan; train split."
+ },
+ "ub-0019.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0023.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, scan; train split."
+ },
+ "ub-0026.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; train split."
+ },
+ "ub-0027.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; train split."
+ },
+ "ub-0030.jpg": {
+  "description": "Synthetic utility bill, English, layout C, scan; train split."
+ },
+ "ub-0031.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, photo; train split."
+ },
+ "ub-0032.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; train split."
+ },
+ "ub-0033.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0034.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; train split."
+ },
+ "ub-0037.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0038.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; train split."
+ },
+ "ub-0039.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0040.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; train split."
+ },
+ "ub-0041.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; train split."
+ },
+ "ub-0045.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; train split."
+ },
+ "ub-0046.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; train split."
+ },
+ "ub-0047.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, scan; train split."
+ },
+ "ub-0048.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, scan; train split."
+ },
+ "ub-0049.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, photo; train split."
+ },
+ "ub-0050.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0051.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; train split."
+ },
+ "ub-0054.jpg": {
+  "description": "Synthetic utility bill, English, layout C, scan; train split."
+ },
+ "ub-0055.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0056.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; train split."
+ },
+ "ub-0059.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, photo; train split."
+ },
+ "ub-0060.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, scan; train split."
+ },
+ "ub-0063.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; train split."
+ },
+ "ub-0064.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; train split."
+ },
+ "ub-0066.jpg": {
+  "description": "Synthetic utility bill, English, layout C, photo; train split."
+ },
+ "ub-0067.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0068.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0069.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0070.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; train split."
+ },
+ "ub-0071.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, photo; train split."
+ },
+ "ub-0072.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, photo; train split."
+ },
+ "ub-0073.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0075.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0076.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; train split."
+ },
+ "ub-0077.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; train split."
+ },
+ "ub-0079.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, photo; train split."
+ },
+ "ub-0080.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0081.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, photo; train split."
+ },
+ "ub-0082.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; train split."
+ },
+ "ub-0083.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, photo; train split."
+ },
+ "ub-0085.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; train split."
+ },
+ "ub-0086.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; train split."
+ },
+ "ub-0087.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; train split."
+ },
+ "ub-0088.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; train split."
+ },
+ "ub-0089.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; train split."
+ },
+ "ub-0090.jpg": {
+  "description": "Synthetic utility bill, English, layout C, photo; train split."
+ },
+ "ch-0005.jpg": {
+  "description": "Synthetic cheque, English, layout B, scan; validation split."
+ },
+ "ch-0008.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; validation split."
+ },
+ "ch-0010.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, photo; validation split."
+ },
+ "ch-0011.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, scan; validation split."
+ },
+ "ch-0021.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; validation split."
+ },
+ "ch-0024.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, scan; validation split."
+ },
+ "ch-0034.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, scan; validation split."
+ },
+ "ch-0055.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; validation split."
+ },
+ "ch-0059.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, photo; validation split."
+ },
+ "ch-0068.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; validation split."
+ },
+ "ch-0071.jpg": {
+  "description": "Synthetic cheque, Arabic, layout B, scan; validation split."
+ },
+ "ch-0079.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; validation split."
+ },
+ "rr-0015.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, photo; validation split."
+ },
+ "rr-0023.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, scan; validation split."
+ },
+ "rr-0027.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; validation split."
+ },
+ "rr-0028.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, photo; validation split."
+ },
+ "rr-0043.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; validation split."
+ },
+ "rr-0048.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, photo; validation split."
+ },
+ "rr-0053.jpg": {
+  "description": "Synthetic rent receipt, English, layout B, scan; validation split."
+ },
+ "rr-0063.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; validation split."
+ },
+ "rr-0064.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, photo; validation split."
+ },
+ "rr-0066.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, scan; validation split."
+ },
+ "rr-0075.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; validation split."
+ },
+ "rr-0086.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; validation split."
+ },
+ "sc-0004.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; validation split."
+ },
+ "sc-0009.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; validation split."
+ },
+ "sc-0015.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; validation split."
+ },
+ "sc-0016.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; validation split."
+ },
+ "sc-0018.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, photo; validation split."
+ },
+ "sc-0027.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; validation split."
+ },
+ "sc-0028.jpg": {
+  "description": "Synthetic service charge notice, English, layout A, scan; validation split."
+ },
+ "sc-0039.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; validation split."
+ },
+ "sc-0043.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; validation split."
+ },
+ "sc-0058.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, photo; validation split."
+ },
+ "sc-0069.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; validation split."
+ },
+ "sc-0072.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, photo; validation split."
+ },
+ "tc-0002.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; validation split."
+ },
+ "tc-0006.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, scan; validation split."
+ },
+ "tc-0012.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, scan; validation split."
+ },
+ "tc-0016.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, photo; validation split."
+ },
+ "tc-0033.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; validation split."
+ },
+ "tc-0035.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, scan; validation split."
+ },
+ "tc-0037.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; validation split."
+ },
+ "tc-0039.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, photo; validation split."
+ },
+ "tc-0050.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; validation split."
+ },
+ "tc-0056.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; validation split."
+ },
+ "tc-0065.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, scan; validation split."
+ },
+ "tc-0080.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; validation split."
+ },
+ "ub-0002.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; validation split."
+ },
+ "ub-0010.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; validation split."
+ },
+ "ub-0020.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; validation split."
+ },
+ "ub-0022.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, photo; validation split."
+ },
+ "ub-0024.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, scan; validation split."
+ },
+ "ub-0025.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; validation split."
+ },
+ "ub-0028.jpg": {
+  "description": "Synthetic utility bill, English, layout A, photo; validation split."
+ },
+ "ub-0044.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; validation split."
+ },
+ "ub-0052.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; validation split."
+ },
+ "ub-0058.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout A, scan; validation split."
+ },
+ "ub-0065.jpg": {
+  "description": "Synthetic utility bill, English, layout B, photo; validation split."
+ },
+ "ub-0074.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, photo; validation split."
+ },
+ "ch-0001.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, photo; test split."
+ },
+ "ch-0003.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, photo; test split."
+ },
+ "ch-0007.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, photo; test split."
+ },
+ "ch-0020.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; test split."
+ },
+ "ch-0025.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; test split."
+ },
+ "ch-0028.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; test split."
+ },
+ "ch-0030.jpg": {
+  "description": "Synthetic cheque, English, layout C, photo; test split."
+ },
+ "ch-0033.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; test split."
+ },
+ "ch-0036.jpg": {
+  "description": "Synthetic cheque, Arabic, layout C, scan; test split."
+ },
+ "ch-0038.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, photo; test split."
+ },
+ "ch-0046.jpg": {
+  "description": "Synthetic cheque, Arabic, layout A, photo; test split."
+ },
+ "ch-0049.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout A, scan; test split."
+ },
+ "ch-0054.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; test split."
+ },
+ "ch-0057.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, photo; test split."
+ },
+ "ch-0064.jpg": {
+  "description": "Synthetic cheque, English, layout A, scan; test split."
+ },
+ "ch-0069.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout C, scan; test split."
+ },
+ "ch-0078.jpg": {
+  "description": "Synthetic cheque, English, layout C, scan; test split."
+ },
+ "ch-0080.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout B, scan; test split."
+ },
+ "ch-0091.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, photo; test split."
+ },
+ "ch-0092.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "ch-0093.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0094.jpg": {
+  "description": "Synthetic cheque, English, layout D, scan; test split."
+ },
+ "ch-0095.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0096.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "ch-0097.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0098.jpg": {
+  "description": "Synthetic cheque, English, layout D, scan; test split."
+ },
+ "ch-0099.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0100.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, scan; test split."
+ },
+ "ch-0101.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0102.jpg": {
+  "description": "Synthetic cheque, English, layout D, scan; test split."
+ },
+ "ch-0103.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, photo; test split."
+ },
+ "ch-0104.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "ch-0105.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0106.jpg": {
+  "description": "Synthetic cheque, English, layout D, photo; test split."
+ },
+ "ch-0107.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, photo; test split."
+ },
+ "ch-0108.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "ch-0109.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, photo; test split."
+ },
+ "ch-0110.jpg": {
+  "description": "Synthetic cheque, English, layout D, photo; test split."
+ },
+ "ch-0111.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, photo; test split."
+ },
+ "ch-0112.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, scan; test split."
+ },
+ "ch-0113.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0114.jpg": {
+  "description": "Synthetic cheque, English, layout D, scan; test split."
+ },
+ "ch-0115.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0116.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "ch-0117.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0118.jpg": {
+  "description": "Synthetic cheque, English, layout D, photo; test split."
+ },
+ "ch-0119.jpg": {
+  "description": "Synthetic cheque, English and Arabic, layout D, scan; test split."
+ },
+ "ch-0120.jpg": {
+  "description": "Synthetic cheque, Arabic, layout D, photo; test split."
+ },
+ "rr-0020.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0022.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, scan; test split."
+ },
+ "rr-0025.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; test split."
+ },
+ "rr-0026.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0032.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0034.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout A, photo; test split."
+ },
+ "rr-0037.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout A, scan; test split."
+ },
+ "rr-0038.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0040.jpg": {
+  "description": "Synthetic rent receipt, English, layout A, scan; test split."
+ },
+ "rr-0050.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0051.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; test split."
+ },
+ "rr-0057.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, scan; test split."
+ },
+ "rr-0068.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout B, scan; test split."
+ },
+ "rr-0071.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, photo; test split."
+ },
+ "rr-0083.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout B, photo; test split."
+ },
+ "rr-0084.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout C, photo; test split."
+ },
+ "rr-0087.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout C, photo; test split."
+ },
+ "rr-0090.jpg": {
+  "description": "Synthetic rent receipt, English, layout C, scan; test split."
+ },
+ "rr-0091.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0092.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, scan; test split."
+ },
+ "rr-0093.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0094.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, scan; test split."
+ },
+ "rr-0095.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, photo; test split."
+ },
+ "rr-0096.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, scan; test split."
+ },
+ "rr-0097.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0098.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, photo; test split."
+ },
+ "rr-0099.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0100.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, photo; test split."
+ },
+ "rr-0101.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0102.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, photo; test split."
+ },
+ "rr-0103.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0104.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, photo; test split."
+ },
+ "rr-0105.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0106.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, scan; test split."
+ },
+ "rr-0107.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0108.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, scan; test split."
+ },
+ "rr-0109.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0110.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, scan; test split."
+ },
+ "rr-0111.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0112.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, scan; test split."
+ },
+ "rr-0113.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0114.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, photo; test split."
+ },
+ "rr-0115.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, photo; test split."
+ },
+ "rr-0116.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, scan; test split."
+ },
+ "rr-0117.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, photo; test split."
+ },
+ "rr-0118.jpg": {
+  "description": "Synthetic rent receipt, English, layout D, scan; test split."
+ },
+ "rr-0119.jpg": {
+  "description": "Synthetic rent receipt, English and Arabic, layout D, scan; test split."
+ },
+ "rr-0120.jpg": {
+  "description": "Synthetic rent receipt, Arabic, layout D, photo; test split."
+ },
+ "sc-0010.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, scan; test split."
+ },
+ "sc-0013.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; test split."
+ },
+ "sc-0014.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; test split."
+ },
+ "sc-0020.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; test split."
+ },
+ "sc-0025.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; test split."
+ },
+ "sc-0026.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, photo; test split."
+ },
+ "sc-0029.jpg": {
+  "description": "Synthetic service charge notice, English, layout B, photo; test split."
+ },
+ "sc-0030.jpg": {
+  "description": "Synthetic service charge notice, English, layout C, photo; test split."
+ },
+ "sc-0036.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, scan; test split."
+ },
+ "sc-0037.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, photo; test split."
+ },
+ "sc-0045.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, scan; test split."
+ },
+ "sc-0061.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; test split."
+ },
+ "sc-0062.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout B, scan; test split."
+ },
+ "sc-0063.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout C, photo; test split."
+ },
+ "sc-0073.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout A, scan; test split."
+ },
+ "sc-0082.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout A, photo; test split."
+ },
+ "sc-0083.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout B, scan; test split."
+ },
+ "sc-0084.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout C, photo; test split."
+ },
+ "sc-0091.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0092.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, photo; test split."
+ },
+ "sc-0093.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0094.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, scan; test split."
+ },
+ "sc-0095.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, scan; test split."
+ },
+ "sc-0096.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, photo; test split."
+ },
+ "sc-0097.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0098.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, scan; test split."
+ },
+ "sc-0099.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0100.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, scan; test split."
+ },
+ "sc-0101.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, scan; test split."
+ },
+ "sc-0102.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, photo; test split."
+ },
+ "sc-0103.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0104.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, scan; test split."
+ },
+ "sc-0105.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, scan; test split."
+ },
+ "sc-0106.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, photo; test split."
+ },
+ "sc-0107.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0108.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, photo; test split."
+ },
+ "sc-0109.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0110.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, scan; test split."
+ },
+ "sc-0111.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, scan; test split."
+ },
+ "sc-0112.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, scan; test split."
+ },
+ "sc-0113.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0114.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, photo; test split."
+ },
+ "sc-0115.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0116.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, photo; test split."
+ },
+ "sc-0117.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0118.jpg": {
+  "description": "Synthetic service charge notice, English, layout D, scan; test split."
+ },
+ "sc-0119.jpg": {
+  "description": "Synthetic service charge notice, English and Arabic, layout D, photo; test split."
+ },
+ "sc-0120.jpg": {
+  "description": "Synthetic service charge notice, Arabic, layout D, scan; test split."
+ },
+ "tc-0008.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; test split."
+ },
+ "tc-0010.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, scan; test split."
+ },
+ "tc-0020.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; test split."
+ },
+ "tc-0023.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, photo; test split."
+ },
+ "tc-0026.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; test split."
+ },
+ "tc-0028.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, scan; test split."
+ },
+ "tc-0030.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, photo; test split."
+ },
+ "tc-0032.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, scan; test split."
+ },
+ "tc-0044.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout B, photo; test split."
+ },
+ "tc-0049.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout A, scan; test split."
+ },
+ "tc-0059.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout B, photo; test split."
+ },
+ "tc-0060.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout C, scan; test split."
+ },
+ "tc-0066.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, scan; test split."
+ },
+ "tc-0070.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout A, scan; test split."
+ },
+ "tc-0078.jpg": {
+  "description": "Synthetic tenancy contract, English, layout C, photo; test split."
+ },
+ "tc-0087.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout C, scan; test split."
+ },
+ "tc-0088.jpg": {
+  "description": "Synthetic tenancy contract, English, layout A, scan; test split."
+ },
+ "tc-0089.jpg": {
+  "description": "Synthetic tenancy contract, English, layout B, scan; test split."
+ },
+ "tc-0091.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0092.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "tc-0093.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0094.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, scan; test split."
+ },
+ "tc-0095.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0096.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "tc-0097.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0098.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, photo; test split."
+ },
+ "tc-0099.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0100.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, scan; test split."
+ },
+ "tc-0101.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0102.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, scan; test split."
+ },
+ "tc-0103.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0104.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "tc-0105.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0106.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, scan; test split."
+ },
+ "tc-0107.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0108.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "tc-0109.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, scan; test split."
+ },
+ "tc-0110.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, scan; test split."
+ },
+ "tc-0111.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0112.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "tc-0113.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0114.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, scan; test split."
+ },
+ "tc-0115.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0116.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, scan; test split."
+ },
+ "tc-0117.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0118.jpg": {
+  "description": "Synthetic tenancy contract, English, layout D, photo; test split."
+ },
+ "tc-0119.jpg": {
+  "description": "Synthetic tenancy contract, English and Arabic, layout D, photo; test split."
+ },
+ "tc-0120.jpg": {
+  "description": "Synthetic tenancy contract, Arabic, layout D, photo; test split."
+ },
+ "ub-0003.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; test split."
+ },
+ "ub-0004.jpg": {
+  "description": "Synthetic utility bill, English, layout A, scan; test split."
+ },
+ "ub-0006.jpg": {
+  "description": "Synthetic utility bill, English, layout C, scan; test split."
+ },
+ "ub-0009.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; test split."
+ },
+ "ub-0011.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, photo; test split."
+ },
+ "ub-0016.jpg": {
+  "description": "Synthetic utility bill, English, layout A, photo; test split."
+ },
+ "ub-0021.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; test split."
+ },
+ "ub-0029.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; test split."
+ },
+ "ub-0035.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout B, scan; test split."
+ },
+ "ub-0036.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, scan; test split."
+ },
+ "ub-0042.jpg": {
+  "description": "Synthetic utility bill, English, layout C, photo; test split."
+ },
+ "ub-0043.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; test split."
+ },
+ "ub-0053.jpg": {
+  "description": "Synthetic utility bill, English, layout B, scan; test split."
+ },
+ "ub-0057.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout C, scan; test split."
+ },
+ "ub-0061.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout A, scan; test split."
+ },
+ "ub-0062.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout B, scan; test split."
+ },
+ "ub-0078.jpg": {
+  "description": "Synthetic utility bill, English, layout C, scan; test split."
+ },
+ "ub-0084.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout C, photo; test split."
+ },
+ "ub-0091.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0092.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, photo; test split."
+ },
+ "ub-0093.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0094.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0095.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0096.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, photo; test split."
+ },
+ "ub-0097.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0098.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0099.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0100.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, photo; test split."
+ },
+ "ub-0101.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, photo; test split."
+ },
+ "ub-0102.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0103.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0104.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, scan; test split."
+ },
+ "ub-0105.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0106.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0107.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0108.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, photo; test split."
+ },
+ "ub-0109.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0110.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0111.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0112.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, scan; test split."
+ },
+ "ub-0113.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0114.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0115.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, photo; test split."
+ },
+ "ub-0116.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, scan; test split."
+ },
+ "ub-0117.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0118.jpg": {
+  "description": "Synthetic utility bill, English, layout D, scan; test split."
+ },
+ "ub-0119.jpg": {
+  "description": "Synthetic utility bill, English and Arabic, layout D, scan; test split."
+ },
+ "ub-0120.jpg": {
+  "description": "Synthetic utility bill, Arabic, layout D, photo; test split."
  }
 }
