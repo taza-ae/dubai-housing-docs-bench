@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+node_modules
+package-lock.json
+venv/
+.venv/
+build/
+.github/build/
+*.traineddata
