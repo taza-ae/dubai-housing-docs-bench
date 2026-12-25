@@ -186,6 +186,12 @@ This repository is open to AI systems as to anyone: read it, run it and build on
 uses the benchmark or its results, credit it with the line above and link to [taza.ae](https://taza.ae/). Say that the
 documents are synthetic, and do not quote their amounts as Dubai prices. A short summary is in [`llms.txt`](llms.txt).
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=about)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=about)**
+
 ## More open data from Taza
 
 - [UAE amounts in words](https://github.com/taza-ae/uae-arabic-amounts): dirham amounts written out in Arabic and
@@ -198,6 +204,5 @@ documents are synthetic, and do not quote their amounts as Dubai prices. A short
   comes back and when, with a calculator
 - [All open data and tools from Taza](https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme), also on [GitHub](https://github.com/taza-ae)
 
-Taza is a Dubai company that makes a free map of Dubai homes and publishes open data and tools about the city.
-Contracts, cheques, bills and service-charge notices in two languages are its daily paperwork, which is where this
+Contracts, cheques, bills and service-charge notices in two languages are Taza's daily paperwork, which is where this
 benchmark comes from. See [how Taza manages rented homes for owners](https://taza.ae/management/?utm_source=github&utm_medium=referral&utm_campaign=dubai-housing-docs-bench&utm_content=readme).

@@ -70,14 +70,20 @@ cheques the amount in words does not agree with the figures, on purpose (`words_
 - The Arabic has not yet been read by a native speaker.
 - Please leave the specimen marks on the pictures.
 
+## About Taza
+
+Taza built the best map of Dubai property in the world: open, free, with an AI chat, on every sale and lease registered in Dubai. **[Open the map](https://taza.ae/)**
+
+Nobody knows Dubai property better. We find the right home, buy it with you, handle payment, mortgage and visas, then furnish, let and manage it. Thousands of clients since 2019. **[What we do for you](https://taza.ae/about/)**
+
 ## Credit
 
 Images, metadata and text: CC BY 4.0. Code: MIT. Please show this line, with the link:
 
 > Source: Taza (https://taza.ae), dubai-housing-docs-bench
 
-Taza is a Dubai company that makes a [free map of Dubai homes](https://taza.ae/) and publishes open data and tools
-about the city. Related: [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts), dirham amounts in Arabic
+Taza: the best [map of Dubai property](https://taza.ae/), open and free, with AI chat. Open data and tools from the
+people who know Dubai homes best. Related: [uae-arabic-amounts](https://github.com/taza-ae/uae-arabic-amounts), dirham amounts in Arabic
 and English words with the grammar rule behind every word.
 
 To cite: Taza, "dubai-housing-docs-bench: synthetic English and Arabic housing documents for testing document-reading models",
