@@ -18,7 +18,7 @@ anybody's papers.
 
 <p align="center"><img src="img/samples.webp" alt="One specimen in each of the four layouts: a contract in layout A, a bill in layout B, a notice in layout C and a receipt in layout D, some as scans and some as photos" width="100%"></p>
 
-**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604597)
+**Also on:** [Zenodo](https://doi.org/10.5281/zenodo.25604597) · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-housing-docs-bench) · [Kaggle](https://www.kaggle.com/datasets/tazaae/dubai-housing-docs-bench)
 
 ## Results
 
